@@ -1,0 +1,882 @@
+image_id,width,height,brightness,contrast,sharpness,noise_estimate,entropy,low_brightness,low_contrast,low_sharpness,high_noise,low_entropy,quality_issues,quality_status
+9006234e30cf,640,480,76.57,28.52,53.91,2.12,6.55,False,False,False,False,False,0,Acceptable
+901028c2b54f,640,480,112.97,32.18,54.75,2.07,6.91,False,False,False,False,False,0,Acceptable
+9031d62a6efb,640,480,82.08,37.93,64.19,2.4,7.0,False,False,False,True,False,1,Acceptable
+90c98069e6f1,2588,1958,101.96,35.76,18.05,0.97,6.51,False,False,True,False,False,1,Acceptable
+90f3a3addf92,2416,1736,79.04,36.51,8.76,0.83,5.22,False,False,True,False,True,2,Needs Review
+90fc89319207,640,480,90.3,30.79,72.73,2.48,6.82,False,False,False,True,False,1,Acceptable
+9156e3f3a878,640,480,118.89,24.86,77.21,2.45,6.26,False,False,False,True,False,1,Acceptable
+91705661f6a8,640,480,86.43,26.42,83.49,2.54,6.52,False,False,False,True,False,1,Acceptable
+9193a240b495,640,480,97.76,26.5,64.69,2.3,6.37,False,False,False,True,False,1,Acceptable
+91b81018ff9d,640,480,115.43,19.06,81.19,2.47,5.9,False,True,False,True,False,2,Needs Review
+91cb9f86e456,640,480,92.33,29.93,36.59,1.68,6.75,False,False,False,False,False,0,Acceptable
+91fb0a2a63fd,640,480,59.6,25.72,33.31,1.65,6.55,True,False,False,False,False,1,Acceptable
+91fc4b2b8c1c,640,480,97.72,32.49,53.07,2.06,6.79,False,False,False,False,False,0,Acceptable
+91fd830b7677,640,480,78.3,20.48,72.63,2.36,5.95,False,True,False,True,False,2,Needs Review
+9215a3ce482b,640,480,76.81,28.42,113.24,3.09,6.55,False,False,False,True,False,1,Acceptable
+9240b949fdc0,640,480,72.77,15.68,22.14,1.29,5.55,False,True,True,False,True,3,Needs Review
+925967c408c7,640,480,91.81,25.67,63.03,2.3,6.15,False,False,False,True,False,1,Acceptable
+9266068354b4,2048,1536,31.39,33.76,20.94,1.27,3.57,True,False,True,False,True,3,Needs Review
+9285ad837947,640,480,87.87,17.78,51.61,1.95,5.27,False,True,False,False,True,2,Needs Review
+9295bc2a4c7a,640,480,83.83,39.53,137.59,3.51,6.94,False,False,False,True,False,1,Acceptable
+929ae04a77a9,2416,1736,82.25,38.79,7.56,0.77,5.67,False,False,True,False,True,2,Needs Review
+92c773457ab2,1050,1050,74.84,40.4,39.87,1.82,5.78,False,False,False,False,True,1,Acceptable
+92eb43fbfd8b,640,480,61.55,22.55,38.05,1.74,6.12,True,True,False,False,False,2,Needs Review
+92ebf5417491,640,480,107.39,26.13,69.05,2.36,6.41,False,False,False,True,False,1,Acceptable
+92f5e1793a37,640,480,109.63,24.74,53.97,2.08,6.31,False,False,False,False,False,0,Acceptable
+9305aafdde3d,640,480,100.86,21.34,65.79,2.29,6.25,False,True,False,True,False,2,Needs Review
+9311beca06a7,640,480,100.96,34.55,115.37,3.18,6.97,False,False,False,True,False,1,Acceptable
+93220677378c,1050,1050,69.69,37.65,44.51,1.9,5.58,True,False,False,False,True,2,Needs Review
+9324f4ff95d2,640,480,102.96,27.64,90.05,2.75,6.59,False,False,False,True,False,1,Acceptable
+933724df128e,2588,1958,67.65,35.44,4.39,0.55,6.45,True,False,True,False,False,2,Needs Review
+9375f39522ab,819,614,44.11,47.69,34.94,1.62,4.04,True,False,False,False,True,2,Needs Review
+938a59f04582,640,480,80.9,26.1,66.92,2.41,6.32,False,False,False,True,False,1,Acceptable
+93aa0b383db9,640,480,87.34,25.28,47.26,1.98,6.21,False,False,False,False,False,0,Acceptable
+93b480980afb,640,480,54.48,21.2,28.26,1.49,5.75,True,True,False,False,True,3,Needs Review
+93c1af8b625c,640,480,100.26,18.94,41.86,1.85,5.93,False,True,False,False,False,1,Acceptable
+93cbafc82f37,640,480,97.59,19.45,52.58,2.05,5.98,False,True,False,False,False,1,Acceptable
+94017cfa574e,2048,1536,30.56,34.54,21.71,1.29,3.69,True,False,True,False,True,3,Needs Review
+94281fced6bb,640,480,89.62,25.57,42.78,1.88,6.27,False,False,False,False,False,0,Acceptable
+944678405e5e,640,480,79.75,23.07,36.37,1.73,6.2,False,False,False,False,False,0,Acceptable
+948c75fbe02f,1050,1050,71.41,39.62,33.26,1.66,5.99,False,False,False,False,False,0,Acceptable
+9496a9b6c38e,2588,1958,70.45,28.46,14.09,0.84,6.43,True,False,True,False,False,2,Needs Review
+94a6e4f3c625,640,480,133.67,31.19,74.82,2.46,6.6,False,False,False,True,False,1,Acceptable
+94fac9bf79e0,640,480,98.16,18.73,52.61,2.03,5.85,False,True,False,False,False,1,Acceptable
+95485b752436,640,480,112.72,29.2,62.15,2.23,6.58,False,False,False,True,False,1,Acceptable
+95753b394d4c,2588,1958,68.49,26.82,5.05,0.59,6.24,True,False,True,False,False,2,Needs Review
+95838f27bb23,640,480,91.08,33.05,48.44,2.01,6.05,False,False,False,False,False,0,Acceptable
+95c3558dc279,1050,1050,76.75,43.11,46.37,1.94,6.11,False,False,False,False,False,0,Acceptable
+95dafd1d5f47,640,480,107.68,26.13,46.92,1.97,6.44,False,False,False,False,False,0,Acceptable
+95e13f31b451,640,480,102.24,26.74,43.39,1.83,6.47,False,False,False,False,False,0,Acceptable
+9600b8ad9d49,819,614,30.51,35.99,25.83,1.37,4.17,True,False,False,False,True,2,Needs Review
+96261748266e,640,480,100.12,41.61,132.68,3.41,7.23,False,False,False,True,False,1,Acceptable
+96602edec13c,640,480,64.03,26.86,80.37,2.58,6.54,True,False,False,True,False,2,Needs Review
+967b01064b9c,640,480,75.9,18.72,48.91,1.96,5.7,False,True,False,False,True,2,Needs Review
+96a3a01f0522,2588,1958,59.0,23.16,3.87,0.51,6.2,True,False,True,False,False,2,Needs Review
+96a8532d5bc5,640,480,74.76,21.41,27.99,1.49,6.06,False,True,False,False,False,1,Acceptable
+96c199f2afcb,640,480,84.83,27.32,57.99,2.27,6.53,False,False,False,True,False,1,Acceptable
+96c21d31212c,1050,1050,73.58,40.28,40.72,1.83,5.88,False,False,False,False,False,0,Acceptable
+96c3445bf5cd,640,480,71.83,23.15,56.58,2.17,6.3,False,False,False,False,False,0,Acceptable
+97168872e4de,640,480,111.6,36.45,94.62,2.68,6.98,False,False,False,True,False,1,Acceptable
+9730d08edebd,2416,1736,64.45,31.29,10.33,0.9,5.58,True,False,True,False,True,3,Needs Review
+9772f0ba0ee7,640,480,93.51,31.75,43.49,1.87,6.81,False,False,False,False,False,0,Acceptable
+978eaa69ae93,640,480,88.9,25.08,33.6,1.67,6.17,False,False,False,False,False,0,Acceptable
+97c4f207ae56,640,480,115.05,28.42,61.47,2.2,6.43,False,False,False,False,False,0,Acceptable
+97cc3916d882,2416,1736,74.28,34.6,9.27,0.86,5.33,False,False,True,False,True,2,Needs Review
+97f6cff9be9d,640,480,71.51,27.13,52.86,2.15,6.41,False,False,False,False,False,0,Acceptable
+980b5ca190ce,640,480,86.81,36.77,88.46,2.76,7.0,False,False,False,True,False,1,Acceptable
+981115ef58ed,640,480,73.11,26.46,70.96,2.52,6.34,False,False,False,True,False,1,Acceptable
+983b3a401c9e,640,480,86.97,28.77,44.47,1.94,6.32,False,False,False,False,False,0,Acceptable
+983f2756d8be,640,480,92.16,20.55,63.05,2.21,6.17,False,True,False,False,False,1,Acceptable
+987f80393a5a,2048,1536,30.95,33.55,23.09,1.34,3.65,True,False,True,False,True,3,Needs Review
+989379d3303a,2416,1736,75.23,34.33,8.89,0.84,5.12,False,False,True,False,True,2,Needs Review
+98b2af334295,640,480,66.87,30.29,45.44,1.95,6.6,True,False,False,False,False,1,Acceptable
+98b46d9f4731,640,480,99.99,27.71,79.38,2.56,6.25,False,False,False,True,False,1,Acceptable
+98c2c42a0317,1050,1050,70.34,38.24,38.56,1.78,5.7,True,False,False,False,True,2,Needs Review
+98c3ff1b4001,640,480,80.1,21.32,35.87,1.67,6.16,False,True,False,False,False,1,Acceptable
+98e2a0c2238d,640,480,102.53,25.93,108.94,3.07,6.44,False,False,False,True,False,1,Acceptable
+98f7c1cefa4b,640,480,81.33,22.05,37.79,1.78,6.19,False,True,False,False,False,1,Acceptable
+990c506d8de0,640,480,122.39,29.34,47.18,1.92,6.69,False,False,False,False,False,0,Acceptable
+995eb7091756,2048,1536,30.9,35.23,23.01,1.33,3.96,True,False,True,False,True,3,Needs Review
+99b0bee3bca7,640,480,79.53,18.72,37.2,1.72,5.8,False,True,False,False,False,1,Acceptable
+99b5603c3ddd,2588,1958,45.98,17.71,3.49,0.48,5.42,True,True,True,False,True,4,Needs Review
+99b6b8ecbcfa,640,480,83.47,28.2,63.35,2.29,6.61,False,False,False,True,False,1,Acceptable
+99c6cf808e47,640,480,91.17,38.54,40.2,1.85,7.12,False,False,False,False,False,0,Acceptable
+99fe5175a56f,2416,1736,80.88,37.76,10.74,0.93,5.61,False,False,True,False,True,2,Needs Review
+9a33293f90b5,2588,1958,63.25,22.13,14.14,0.84,5.81,True,True,True,False,False,3,Needs Review
+9a36c6d23fe8,640,480,72.65,25.25,23.48,1.35,6.25,False,False,True,False,False,1,Acceptable
+9a514aa26e2f,640,480,104.29,24.36,47.12,1.95,6.33,False,False,False,False,False,0,Acceptable
+9a7e2e8fa01a,2048,1536,33.52,36.39,23.92,1.37,3.66,True,False,False,False,True,2,Needs Review
+9a9091fd7806,2416,1736,82.07,38.18,7.93,0.79,5.59,False,False,True,False,True,2,Needs Review
+9aaf74b298c2,640,480,86.68,28.73,38.99,1.69,6.77,False,False,False,False,False,0,Acceptable
+9ae71f3f62d1,2048,1536,35.42,38.9,23.19,1.35,3.72,True,False,True,False,True,3,Needs Review
+9b325a96f41a,640,480,83.76,16.73,58.46,2.07,5.86,False,True,False,False,False,1,Acceptable
+9b4b809730ec,640,480,106.27,19.46,89.65,2.58,5.91,False,True,False,True,False,2,Needs Review
+9b5f62614c14,640,480,111.46,23.19,60.08,2.12,6.31,False,False,False,False,False,0,Acceptable
+9b9907171049,640,480,115.71,31.79,50.63,1.98,6.77,False,False,False,False,False,0,Acceptable
+9baaa9117adb,640,480,77.94,26.87,62.39,2.27,6.43,False,False,False,True,False,1,Acceptable
+9bd683e16325,640,480,91.26,22.67,45.69,1.91,6.02,False,True,False,False,False,1,Acceptable
+9c27b212d50b,640,480,109.19,21.52,56.82,2.14,6.22,False,True,False,False,False,1,Acceptable
+9c2c32cbda5a,1050,1050,80.08,42.99,45.05,1.94,5.7,False,False,False,False,True,1,Acceptable
+9c5ba656e978,2416,1736,79.61,36.51,8.24,0.81,5.35,False,False,True,False,True,2,Needs Review
+9c73a69a7911,640,480,81.86,21.2,28.9,1.51,5.87,False,True,False,False,False,1,Acceptable
+9cd7e434aa47,640,480,106.77,26.35,87.58,2.72,6.44,False,False,False,True,False,1,Acceptable
+9d19500e74c9,640,480,112.35,22.28,57.95,2.14,5.96,False,True,False,False,False,1,Acceptable
+9d2327e95076,640,480,78.54,27.23,55.95,2.09,6.45,False,False,False,False,False,0,Acceptable
+9d3000de91bd,640,480,75.66,25.42,34.63,1.65,6.13,False,False,False,False,False,0,Acceptable
+9d5061ccc54c,640,480,101.08,30.62,70.4,2.43,6.61,False,False,False,True,False,1,Acceptable
+9d71c73256a8,640,480,64.96,26.13,57.55,2.23,6.44,True,False,False,True,False,2,Needs Review
+9d9de8c9afb5,640,480,104.51,20.67,45.35,1.83,6.15,False,True,False,False,False,1,Acceptable
+9db8a8b68de9,640,480,73.8,25.12,41.83,1.87,6.27,False,False,False,False,False,0,Acceptable
+9df628dd2d68,640,480,82.7,25.33,55.06,2.12,6.21,False,False,False,False,False,0,Acceptable
+9eabe2bdf1e9,640,480,84.69,22.5,28.22,1.45,6.14,False,True,False,False,False,1,Acceptable
+9eac62719123,2588,1958,80.27,41.1,5.5,0.62,6.95,False,False,True,False,False,1,Acceptable
+9ec84fe4292a,640,480,70.9,22.25,30.97,1.58,6.17,True,True,False,False,False,2,Needs Review
+9ed194d1942c,640,480,88.42,18.01,39.55,1.76,5.92,False,True,False,False,False,1,Acceptable
+9ede102f5e7b,640,480,75.67,26.24,37.12,1.66,6.58,False,False,False,False,False,0,Acceptable
+9efba19d237c,640,480,67.02,29.71,28.12,1.54,6.37,True,False,False,False,False,1,Acceptable
+9f124cfb3f5d,640,480,92.38,35.13,62.62,2.28,6.95,False,False,False,True,False,1,Acceptable
+9f1af957139f,640,480,79.67,22.08,59.01,2.18,5.96,False,True,False,False,False,1,Acceptable
+9f2317a63b63,640,480,89.6,25.4,50.74,2.07,6.33,False,False,False,False,False,0,Acceptable
+9f2539320e85,640,480,80.84,26.84,33.88,1.69,6.35,False,False,False,False,False,0,Acceptable
+9f3457c79515,640,480,79.22,20.16,41.48,1.84,5.85,False,True,False,False,False,1,Acceptable
+9f70f457f732,640,480,79.59,21.34,46.28,1.85,5.76,False,True,False,False,True,2,Needs Review
+9f7eaf224b00,2416,1736,72.66,34.41,7.85,0.79,5.63,False,False,True,False,True,2,Needs Review
+9f90ceaacec9,640,480,101.09,20.13,52.35,1.99,5.99,False,True,False,False,False,1,Acceptable
+9fd4cd92b5e3,640,480,106.38,24.7,49.39,1.92,6.48,False,False,False,False,False,0,Acceptable
+9fe34f463cef,640,480,69.47,19.99,38.5,1.8,5.88,True,True,False,False,False,2,Needs Review
+9ff8eaf27f82,640,480,79.1,23.88,29.0,1.53,6.12,False,False,False,False,False,0,Acceptable
+a00e9f3e46b3,2588,1958,41.95,21.25,11.93,0.76,5.95,True,True,True,False,False,3,Needs Review
+a0445b9d4930,640,480,92.68,23.72,49.76,2.02,6.26,False,False,False,False,False,0,Acceptable
+a07855461605,2588,1958,68.17,22.53,13.9,0.83,5.61,True,True,True,False,True,4,Needs Review
+a0ad897e6ef3,640,480,56.18,21.39,30.22,1.6,5.87,True,True,False,False,False,2,Needs Review
+a0c6e8c3c68f,640,480,106.21,29.11,80.52,2.53,6.49,False,False,False,True,False,1,Acceptable
+a0cc05ce59fa,640,480,108.6,22.04,44.84,1.87,6.25,False,True,False,False,False,1,Acceptable
+a0d3fd0386d9,640,480,72.47,25.5,52.66,1.96,6.42,False,False,False,False,False,0,Acceptable
+a131a9496b82,2416,1736,73.61,34.56,10.77,0.92,5.56,False,False,True,False,True,2,Needs Review
+a1452b3e185b,640,480,89.55,26.21,52.73,2.08,6.22,False,False,False,False,False,0,Acceptable
+a14c98b20437,640,480,60.05,28.55,24.01,1.4,6.41,True,False,False,False,False,1,Acceptable
+a150cde164c1,2416,1736,78.69,36.57,8.2,0.81,5.41,False,False,True,False,True,2,Needs Review
+a15d713a7782,640,480,90.71,22.2,74.36,2.51,6.18,False,True,False,True,False,2,Needs Review
+a18e97c55688,640,480,99.66,30.41,81.8,2.67,6.81,False,False,False,True,False,1,Acceptable
+a1eb5f42737e,640,480,87.6,28.07,62.52,2.22,6.45,False,False,False,False,False,0,Acceptable
+a203f9f5c288,640,480,96.02,31.5,30.33,1.58,6.77,False,False,False,False,False,0,Acceptable
+a20cb71c8cb8,640,480,112.24,18.25,53.9,2.05,5.75,False,True,False,False,True,2,Needs Review
+a2183cf3a237,819,614,23.44,25.59,18.88,1.17,3.55,True,False,True,False,True,3,Needs Review
+a2319c2af727,640,480,68.68,25.58,64.62,2.16,6.49,True,False,False,False,False,1,Acceptable
+a23f0953f08c,2588,1958,60.59,22.84,13.61,0.82,6.16,True,False,True,False,False,2,Needs Review
+a252632b8c91,640,480,55.98,11.7,24.43,1.36,5.25,True,True,False,False,True,3,Needs Review
+a252a97fbaec,640,480,98.38,26.24,61.89,2.18,6.39,False,False,False,False,False,0,Acceptable
+a2c2dcbcc398,2416,1736,86.91,41.21,7.24,0.76,5.75,False,False,True,False,True,2,Needs Review
+a2d894364873,640,480,113.06,29.74,72.4,2.46,6.74,False,False,False,True,False,1,Acceptable
+a3537724b9a5,1050,1050,80.66,43.27,43.16,1.89,5.67,False,False,False,False,True,1,Acceptable
+a3e5281f3158,640,480,81.88,26.78,56.97,2.22,6.66,False,False,False,False,False,0,Acceptable
+a4105f653783,640,480,89.5,30.88,48.36,2.01,6.6,False,False,False,False,False,0,Acceptable
+a435c6136916,640,480,122.84,23.43,68.59,2.35,6.29,False,False,False,True,False,1,Acceptable
+a444ca028295,640,480,105.55,21.6,46.4,1.83,6.0,False,True,False,False,False,1,Acceptable
+a48d59891a94,640,480,108.26,20.77,55.0,2.04,6.05,False,True,False,False,False,1,Acceptable
+a49b59299236,640,480,80.62,25.11,36.63,1.74,6.46,False,False,False,False,False,0,Acceptable
+a512464b26bf,2416,1736,81.18,37.26,7.69,0.78,5.37,False,False,True,False,True,2,Needs Review
+a5867e3dde29,640,480,57.58,21.7,26.34,1.39,6.11,True,True,False,False,False,2,Needs Review
+a5b28de176ba,640,480,77.32,28.95,67.87,2.31,6.33,False,False,False,True,False,1,Acceptable
+a5ea92b7864c,640,480,94.38,24.52,23.7,1.4,6.33,False,False,False,False,False,0,Acceptable
+a6135b708059,2588,1958,61.69,29.27,13.57,0.82,6.1,True,False,True,False,False,2,Needs Review
+a6276ef5053b,640,480,83.87,22.8,63.3,2.2,6.31,False,False,False,False,False,0,Acceptable
+a62983766a21,640,480,118.3,23.46,53.37,2.1,6.09,False,False,False,False,False,0,Acceptable
+a6533f3144ba,640,480,59.52,29.78,52.78,2.09,6.21,True,False,False,False,False,1,Acceptable
+a6556e9206b2,2048,1536,35.75,39.93,20.41,1.25,3.98,True,False,True,False,True,3,Needs Review
+a66d287411ee,640,480,114.86,20.82,56.03,2.13,6.11,False,True,False,False,False,1,Acceptable
+a67503dd5c37,640,480,124.29,31.03,400.36,5.45,6.71,False,False,False,True,False,1,Acceptable
+a678c7bdd312,640,480,89.52,31.7,35.31,1.69,6.82,False,False,False,False,False,0,Acceptable
+a69162579d65,640,480,81.42,29.76,79.25,2.59,6.76,False,False,False,True,False,1,Acceptable
+a6940316fe47,640,480,71.65,21.06,44.54,1.88,5.79,False,True,False,False,True,2,Needs Review
+a6aa2030d1f6,2592,1944,43.69,36.72,15.65,1.13,5.09,True,False,True,False,True,3,Needs Review
+a6d6248e1d55,640,480,109.57,24.72,77.89,2.56,6.23,False,False,False,True,False,1,Acceptable
+a6e5dd321ae4,640,480,73.51,30.16,55.09,2.09,6.62,False,False,False,False,False,0,Acceptable
+a71375ac84f6,640,480,103.92,17.52,56.38,2.06,5.72,False,True,False,False,True,2,Needs Review
+a766e99ac908,640,480,112.05,31.48,84.35,2.61,6.72,False,False,False,True,False,1,Acceptable
+a7699068be9a,640,480,112.42,27.63,53.46,2.08,6.53,False,False,False,False,False,0,Acceptable
+a77c37529ee7,640,480,105.04,22.38,54.36,2.08,6.29,False,True,False,False,False,1,Acceptable
+a78b86e53095,640,480,103.97,26.34,57.64,2.16,6.49,False,False,False,False,False,0,Acceptable
+a7c338c946be,640,480,121.68,23.17,69.78,2.37,6.12,False,False,False,True,False,1,Acceptable
+a807402308f2,640,480,90.23,20.1,52.57,2.05,5.91,False,True,False,False,False,1,Acceptable
+a8798ba9d196,640,480,89.82,41.08,45.98,2.05,6.87,False,False,False,False,False,0,Acceptable
+a87e705d63ee,640,480,70.94,33.97,38.7,1.75,6.92,True,False,False,False,False,1,Acceptable
+a8a268334c78,640,480,59.79,22.01,35.2,1.74,5.9,True,True,False,False,False,2,Needs Review
+a8df9599a564,2416,1736,63.66,29.65,7.06,0.74,5.23,True,False,True,False,True,3,Needs Review
+a9006f6480a7,640,480,103.29,22.46,54.43,2.08,6.28,False,True,False,False,False,1,Acceptable
+a924c71421de,640,480,111.52,29.9,133.92,3.33,6.7,False,False,False,True,False,1,Acceptable
+a93db82a21e1,640,480,107.02,28.2,119.54,3.07,6.64,False,False,False,True,False,1,Acceptable
+a94217c6d4fb,640,480,82.03,28.93,55.7,2.18,6.4,False,False,False,False,False,0,Acceptable
+a958957485f1,2416,1736,76.55,35.78,8.91,0.84,5.51,False,False,True,False,True,2,Needs Review
+a99e7996c664,819,614,40.34,43.87,32.47,1.56,4.01,True,False,False,False,True,2,Needs Review
+a9bc8e153c30,640,480,96.27,27.04,62.51,2.27,6.37,False,False,False,True,False,1,Acceptable
+aa2c125a8ab8,640,480,109.71,25.07,60.58,2.15,6.49,False,False,False,False,False,0,Acceptable
+aa381cb2abd2,640,480,81.18,32.7,75.26,2.53,6.74,False,False,False,True,False,1,Acceptable
+aa60bff84a4c,640,480,98.47,26.99,67.05,2.26,6.57,False,False,False,True,False,1,Acceptable
+aa7e34315323,640,480,103.99,25.05,45.74,1.94,6.39,False,False,False,False,False,0,Acceptable
+aaa2cf8d02ef,640,480,58.13,18.87,31.5,1.57,5.97,True,True,False,False,False,2,Needs Review
+aabeb044a306,640,480,80.32,17.99,47.17,1.83,5.66,False,True,False,False,True,2,Needs Review
+aad278dd0f28,2048,1536,37.52,40.55,21.99,1.32,3.74,True,False,True,False,True,3,Needs Review
+aad8225d1252,640,480,87.62,37.36,41.74,1.82,6.99,False,False,False,False,False,0,Acceptable
+aad86eddfe58,2416,1736,82.78,37.36,9.59,0.87,5.2,False,False,True,False,True,2,Needs Review
+ab1fc7f40d64,640,480,70.35,17.17,63.5,2.09,5.93,True,True,False,False,False,2,Needs Review
+ab20ac20337a,640,480,78.76,18.63,43.37,1.81,6.03,False,True,False,False,False,1,Acceptable
+ab27ad586cce,640,480,81.45,28.22,30.24,1.53,6.48,False,False,False,False,False,0,Acceptable
+ab2daf10fd97,640,480,114.69,20.93,52.04,2.02,6.13,False,True,False,False,False,1,Acceptable
+ab3050f000f5,640,480,109.04,26.09,81.61,2.57,6.51,False,False,False,True,False,1,Acceptable
+ab49679c489a,640,480,97.96,25.61,40.94,1.84,6.38,False,False,False,False,False,0,Acceptable
+ab51d81bb302,640,480,90.16,20.52,60.94,2.19,6.03,False,True,False,False,False,1,Acceptable
+ab59dfa8dfa2,640,480,90.6,33.03,66.42,2.4,6.83,False,False,False,True,False,1,Acceptable
+ab6a3748da27,640,480,90.62,17.53,32.15,1.6,5.68,False,True,False,False,True,2,Needs Review
+ab796d05745b,819,614,20.37,22.61,13.23,0.97,3.61,True,True,True,False,True,4,Needs Review
+ab7acf4fcbf0,2416,1736,91.51,42.35,7.67,0.78,5.69,False,False,True,False,True,2,Needs Review
+abd5b64eb7c8,2588,1958,54.11,27.92,12.42,0.78,6.18,True,False,True,False,False,2,Needs Review
+abd992633744,640,480,90.62,23.67,79.15,2.53,5.89,False,False,False,True,False,1,Acceptable
+ac1ead3c51c6,640,480,106.21,24.19,57.9,2.13,6.31,False,False,False,False,False,0,Acceptable
+ac601d2e714d,2416,1736,73.43,34.43,10.94,0.93,5.45,False,False,True,False,True,2,Needs Review
+ac65fb85276d,1050,1050,80.56,45.42,46.19,1.94,6.18,False,False,False,False,False,0,Acceptable
+ac6c7462887b,640,480,85.67,21.76,55.0,2.16,5.96,False,True,False,False,False,1,Acceptable
+ac93ddd2c5a7,2416,1736,85.28,38.9,6.89,0.74,5.39,False,False,True,False,True,2,Needs Review
+acb0e59ebfcd,640,480,71.2,38.86,91.47,2.72,7.09,True,False,False,True,False,2,Needs Review
+acb732e347c0,640,480,95.93,30.71,71.62,2.38,6.66,False,False,False,True,False,1,Acceptable
+acd52452b9a2,640,480,84.9,19.45,30.94,1.57,5.88,False,True,False,False,False,1,Acceptable
+acd5ea4e65ee,2416,1736,92.18,44.08,8.79,0.85,6.03,False,False,True,False,False,1,Acceptable
+ad13303b17c9,640,480,108.43,22.91,58.22,2.07,6.28,False,False,False,False,False,0,Acceptable
+ad1cbd4b97ad,640,480,101.9,21.79,56.16,2.08,5.84,False,True,False,False,False,1,Acceptable
+ad225d153500,640,480,69.85,25.38,36.7,1.76,6.27,True,False,False,False,False,1,Acceptable
+ad24860aee94,640,480,79.94,20.18,35.72,1.72,6.01,False,True,False,False,False,1,Acceptable
+ad25a4f5beba,640,480,107.9,27.32,58.61,2.12,6.45,False,False,False,False,False,0,Acceptable
+ad4c27a10804,2588,1958,73.75,31.6,14.46,0.85,6.64,False,False,True,False,False,1,Acceptable
+ad7675128e0c,640,480,85.22,21.24,54.89,2.08,6.1,False,True,False,False,False,1,Acceptable
+ad893b080457,640,480,87.5,28.0,57.47,2.13,6.61,False,False,False,False,False,0,Acceptable
+adb38b7630c7,640,480,108.3,23.72,74.69,2.42,6.37,False,False,False,True,False,1,Acceptable
+ade59f8a4564,819,614,45.22,48.15,38.97,1.71,3.78,True,False,False,False,True,2,Needs Review
+ae1cc896a422,2048,1536,51.81,58.03,20.77,1.28,4.29,True,False,True,False,True,3,Needs Review
+ae23bd4b0b57,640,480,64.69,25.05,33.28,1.63,5.83,True,False,False,False,False,1,Acceptable
+ae2fda60811b,640,480,86.81,27.38,59.46,2.14,6.48,False,False,False,False,False,0,Acceptable
+ae307e24355b,640,480,122.69,25.24,82.91,2.48,6.39,False,False,False,True,False,1,Acceptable
+ae39a208b180,640,480,91.78,19.12,38.51,1.73,5.64,False,True,False,False,True,2,Needs Review
+ae3ab8ac036c,640,480,67.9,31.15,66.96,2.46,6.87,True,False,False,True,False,2,Needs Review
+ae43fbdb0db5,640,480,125.64,27.38,47.74,1.93,6.44,False,False,False,False,False,0,Acceptable
+ae61b6385750,640,480,100.98,37.37,63.07,2.37,6.94,False,False,False,True,False,1,Acceptable
+af12ccf257d3,640,480,101.78,29.8,99.32,2.9,6.74,False,False,False,True,False,1,Acceptable
+af1b40174e18,640,480,107.65,31.13,52.64,2.03,6.81,False,False,False,False,False,0,Acceptable
+af1d9213ef42,640,480,77.26,27.71,51.26,1.97,6.57,False,False,False,False,False,0,Acceptable
+af79af943ec6,640,480,118.63,20.09,56.1,2.09,5.93,False,True,False,False,False,1,Acceptable
+af894868d352,640,480,64.97,24.13,58.21,2.23,6.27,True,False,False,True,False,2,Needs Review
+af8c79d4a864,2416,1736,82.05,36.83,12.45,1.0,4.94,False,False,True,False,True,2,Needs Review
+af9d45e2f834,640,480,120.85,20.37,72.24,2.33,5.76,False,True,False,True,True,3,Needs Review
+afb77c0d5ca3,640,480,101.7,22.62,49.06,1.91,6.33,False,True,False,False,False,1,Acceptable
+afb7907b77d9,640,480,98.26,20.9,44.69,1.87,6.14,False,True,False,False,False,1,Acceptable
+afc9e5eb7158,640,480,73.09,22.97,22.12,1.3,5.89,False,False,True,False,False,1,Acceptable
+afe3ed0f5671,640,480,75.92,32.6,41.91,1.82,6.95,False,False,False,False,False,0,Acceptable
+afe657fa2f7d,640,480,66.41,16.2,41.26,1.7,5.71,True,True,False,False,True,3,Needs Review
+b00235fc4967,2416,1736,58.63,27.23,9.79,0.88,5.23,True,False,True,False,True,3,Needs Review
+b01de692186b,640,480,94.19,29.31,48.47,1.98,6.73,False,False,False,False,False,0,Acceptable
+b042fdb1e1a1,640,480,126.65,28.34,49.72,1.97,6.56,False,False,False,False,False,0,Acceptable
+b0767b7577e4,640,480,112.04,27.04,65.94,2.31,6.44,False,False,False,True,False,1,Acceptable
+b081fecd7600,2416,1736,73.28,34.45,8.95,0.84,5.31,False,False,True,False,True,2,Needs Review
+b09e9ba256f7,640,480,71.7,28.08,46.69,1.97,6.64,False,False,False,False,False,0,Acceptable
+b0ac3ccbfb36,640,480,97.75,21.78,63.04,2.23,6.14,False,True,False,True,False,2,Needs Review
+b0b0d564e6c6,640,480,88.61,25.34,131.24,3.23,6.52,False,False,False,True,False,1,Acceptable
+b0c55927f712,640,480,79.0,24.53,38.42,1.76,6.08,False,False,False,False,False,0,Acceptable
+b0d2c5ac27ed,640,480,68.69,20.19,55.76,2.05,6.09,True,True,False,False,False,2,Needs Review
+b0fc3ca722ba,640,480,65.27,19.59,38.62,1.74,5.77,True,True,False,False,True,3,Needs Review
+b16787f65d49,2588,1958,61.54,21.2,13.33,0.81,5.83,True,True,True,False,False,3,Needs Review
+b17545486692,640,480,73.12,35.44,152.8,3.6,6.93,False,False,False,True,False,1,Acceptable
+b1ea863519a7,2416,1736,71.3,34.08,9.01,0.84,5.61,True,False,True,False,True,3,Needs Review
+b1f69a5b75d4,640,480,117.9,32.59,110.89,3.08,6.81,False,False,False,True,False,1,Acceptable
+b1fe958f25d1,640,480,60.83,30.53,35.43,1.78,6.18,True,False,False,False,False,1,Acceptable
+b214c2228c53,640,480,77.35,17.02,50.53,2.05,5.33,False,True,False,False,True,2,Needs Review
+b21c1ff1bb64,640,480,96.84,22.87,70.95,2.45,6.14,False,False,False,True,False,1,Acceptable
+b22d649a343a,640,480,119.32,24.69,102.31,2.78,6.32,False,False,False,True,False,1,Acceptable
+b243620b82aa,819,614,33.81,38.27,24.15,1.32,4.09,True,False,False,False,True,2,Needs Review
+b26d1ec8c81a,640,480,79.02,27.16,43.49,1.89,6.66,False,False,False,False,False,0,Acceptable
+b27b5b53e383,640,480,82.05,31.49,43.41,1.97,6.71,False,False,False,False,False,0,Acceptable
+b28619c58d35,2588,1958,64.95,29.45,4.58,0.56,6.49,True,False,True,False,False,2,Needs Review
+b29bd35acaf6,2416,1736,75.42,35.24,8.05,0.79,5.5,False,False,True,False,True,2,Needs Review
+b31e601ffdc7,640,480,115.31,20.62,56.37,2.16,5.98,False,True,False,False,False,1,Acceptable
+b3aaa2cd3308,2588,1958,67.36,27.57,4.73,0.57,6.19,True,False,True,False,False,2,Needs Review
+b3db392f5ee8,2416,1736,78.83,36.59,10.15,0.9,5.48,False,False,True,False,True,2,Needs Review
+b40863d24767,640,480,109.77,29.05,99.1,2.91,6.67,False,False,False,True,False,1,Acceptable
+b430b6148d0b,640,480,115.33,22.33,72.44,2.39,6.17,False,True,False,True,False,2,Needs Review
+b4316f572eaa,640,480,70.71,28.82,64.19,2.33,6.43,True,False,False,True,False,2,Needs Review
+b436e2bfeabe,2416,1736,72.68,33.21,8.02,0.79,5.17,False,False,True,False,True,2,Needs Review
+b48785a5f763,640,480,99.96,21.12,91.06,2.72,6.03,False,True,False,True,False,2,Needs Review
+b4aa74fa7811,640,480,91.22,32.99,53.21,2.01,7.0,False,False,False,False,False,0,Acceptable
+b4f238551dfe,640,480,107.96,20.16,63.09,2.23,5.94,False,True,False,True,False,2,Needs Review
+b4f43e48009a,640,480,79.55,24.17,57.48,2.14,5.88,False,False,False,False,False,0,Acceptable
+b501a5bdd0cc,640,480,97.91,20.23,51.33,2.01,5.66,False,True,False,False,True,2,Needs Review
+b510ee1cfc21,640,480,107.58,29.88,104.68,2.87,6.71,False,False,False,True,False,1,Acceptable
+b5190b4f1d59,2588,1958,45.92,16.02,12.03,0.76,5.33,True,True,True,False,True,4,Needs Review
+b59604582a69,2416,1736,96.39,43.1,9.14,0.86,5.09,False,False,True,False,True,2,Needs Review
+b5967c4f8545,640,480,67.7,23.37,29.93,1.53,5.89,True,False,False,False,False,1,Acceptable
+b5a43f4f66b6,640,480,130.31,19.29,46.85,1.9,5.8,False,True,False,False,False,1,Acceptable
+b5c4cae30f91,640,480,114.67,20.75,47.08,1.92,5.96,False,True,False,False,False,1,Acceptable
+b5d91947038f,2416,1736,73.9,36.51,10.23,0.9,5.93,False,False,True,False,False,1,Acceptable
+b5dfdc8b2b87,819,614,41.78,44.33,28.65,1.46,3.6,True,False,False,False,True,2,Needs Review
+b5ef4a1296d4,640,480,74.0,38.23,92.38,2.94,6.54,False,False,False,True,False,1,Acceptable
+b6017bf3847d,2416,1736,83.31,38.29,11.48,0.96,5.43,False,False,True,False,True,2,Needs Review
+b62254c29af8,1476,1117,78.77,29.34,145.51,2.64,6.23,False,False,False,True,False,1,Acceptable
+b6937fc5672f,640,480,95.61,25.68,56.84,2.17,6.52,False,False,False,False,False,0,Acceptable
+b6a4d7da60a7,640,480,102.78,27.78,64.05,2.28,6.55,False,False,False,True,False,1,Acceptable
+b6cf540b6935,2416,1736,89.53,41.38,11.09,0.94,5.59,False,False,True,False,True,2,Needs Review
+b6e7ae30e458,2896,1944,50.44,45.48,5.47,0.65,4.67,True,False,True,False,True,3,Needs Review
+b70b29ad9e23,640,480,113.98,24.45,56.81,2.12,6.35,False,False,False,False,False,0,Acceptable
+b75dedf39e2a,640,480,102.93,28.12,77.7,2.49,6.31,False,False,False,True,False,1,Acceptable
+b78412d404fc,640,480,112.97,33.4,117.52,3.25,6.59,False,False,False,True,False,1,Acceptable
+b7950b4753f9,640,480,108.78,23.04,34.67,1.61,6.21,False,False,False,False,False,0,Acceptable
+b79bc424675f,2588,1958,48.36,22.07,12.23,0.77,6.07,True,True,True,False,False,3,Needs Review
+b7b9839a025b,2416,1736,74.18,36.22,11.68,0.96,5.87,False,False,True,False,False,1,Acceptable
+b7c8cd2a6b2c,640,480,105.44,17.59,60.94,2.19,5.7,False,True,False,False,True,2,Needs Review
+b7d617607c6e,640,480,92.29,19.84,39.04,1.73,5.97,False,True,False,False,False,1,Acceptable
+b807f431700b,640,480,70.64,28.3,32.1,1.55,6.6,True,False,False,False,False,1,Acceptable
+b82e6271eaa5,640,480,91.1,20.76,33.09,1.65,6.13,False,True,False,False,False,1,Acceptable
+b856313783fb,2588,1958,47.16,24.92,12.15,0.76,5.97,True,False,True,False,False,2,Needs Review
+b876a85c43f9,640,480,82.99,19.06,47.56,1.97,6.03,False,True,False,False,False,1,Acceptable
+b8b36543507f,640,480,74.57,18.53,36.36,1.68,5.57,False,True,False,False,True,2,Needs Review
+b8c5029576f7,640,480,93.61,22.37,68.74,2.42,6.33,False,True,False,True,False,2,Needs Review
+b8e0fb561c0c,640,480,63.13,25.47,43.65,1.89,6.51,True,False,False,False,False,1,Acceptable
+b8fe9bf02740,640,480,112.96,22.38,67.77,2.41,6.1,False,True,False,True,False,2,Needs Review
+b90a9ac76003,2588,1958,62.99,29.93,14.0,0.83,6.4,True,False,True,False,False,2,Needs Review
+b9195b82342b,640,480,102.05,26.44,60.33,2.31,6.37,False,False,False,True,False,1,Acceptable
+b92c3f9c4f1a,640,480,69.49,27.22,47.25,1.85,6.69,True,False,False,False,False,1,Acceptable
+b93f6b61c889,640,480,80.46,26.77,77.25,2.54,6.51,False,False,False,True,False,1,Acceptable
+b9896cdaa409,640,480,125.25,38.95,134.96,3.42,7.16,False,False,False,True,False,1,Acceptable
+b9a598e33aa9,2588,1958,46.62,21.03,12.58,0.78,5.82,True,True,True,False,False,3,Needs Review
+b9d2e411d7a5,640,480,83.39,21.84,43.42,1.87,6.22,False,True,False,False,False,1,Acceptable
+b9ee6ecab720,640,480,80.15,18.73,45.51,1.93,5.99,False,True,False,False,False,1,Acceptable
+b9f4fa36c061,640,480,69.76,26.09,49.33,2.04,6.31,True,False,False,False,False,1,Acceptable
+ba1ad5bac85c,640,480,57.16,33.03,56.36,2.18,6.61,True,False,False,False,False,1,Acceptable
+ba1c620284fa,640,480,98.98,26.54,53.57,2.06,6.38,False,False,False,False,False,0,Acceptable
+ba2fc27e7f12,640,480,81.16,19.99,28.36,1.47,5.97,False,True,False,False,False,1,Acceptable
+ba482933d0e3,640,480,83.88,19.39,45.4,1.82,6.03,False,True,False,False,False,1,Acceptable
+ba8e74535796,640,480,84.64,22.75,56.75,2.17,5.83,False,True,False,False,False,1,Acceptable
+ba9dbc90fdf1,1050,1050,71.19,38.12,32.78,1.64,5.61,True,False,False,False,True,2,Needs Review
+bab03e16c029,640,480,111.96,21.63,48.45,2.0,5.96,False,True,False,False,False,1,Acceptable
+badf9d11fe77,819,614,34.78,38.19,27.33,1.42,3.86,True,False,False,False,True,2,Needs Review
+bae2e0f0943e,640,480,91.19,32.02,65.8,2.31,6.72,False,False,False,True,False,1,Acceptable
+baf2f593243e,640,480,80.18,26.2,48.89,2.1,6.4,False,False,False,False,False,0,Acceptable
+bafc8f7940f0,640,480,112.72,26.64,48.27,2.02,6.58,False,False,False,False,False,0,Acceptable
+bb0f83e7224f,2588,1958,51.47,19.03,12.37,0.77,5.87,True,True,True,False,False,3,Needs Review
+bb25b28d11c4,640,480,84.61,25.35,29.45,1.56,6.36,False,False,False,False,False,0,Acceptable
+bb4a8b80b7ee,640,480,95.28,29.08,43.48,1.92,6.27,False,False,False,False,False,0,Acceptable
+bb53d6785e8a,640,480,118.7,30.43,92.03,2.78,6.82,False,False,False,True,False,1,Acceptable
+bbc58fd26e9d,640,480,79.36,22.59,52.24,2.1,6.16,False,True,False,False,False,1,Acceptable
+bc0a50485c85,1050,1050,82.04,44.19,43.76,1.9,5.69,False,False,False,False,True,1,Acceptable
+bc2a4b1c45b0,640,480,96.87,25.57,98.94,2.85,6.45,False,False,False,True,False,1,Acceptable
+bc7419fa4437,2588,1958,52.29,23.6,13.63,0.81,5.82,True,False,True,False,False,2,Needs Review
+bc8d12d09cf0,2588,1958,56.91,24.53,13.64,0.82,6.31,True,False,True,False,False,2,Needs Review
+bc9d8ac89c82,640,480,106.96,31.78,146.33,3.53,6.9,False,False,False,True,False,1,Acceptable
+bca38b014cdd,640,480,109.46,18.8,69.91,2.37,5.86,False,True,False,True,False,2,Needs Review
+bccb2c2c4216,640,480,110.35,25.45,59.32,2.22,6.46,False,False,False,False,False,0,Acceptable
+bd027726e13b,2588,1958,54.41,23.55,12.67,0.79,6.08,True,False,True,False,False,2,Needs Review
+bd3bd6aac8e2,640,480,115.86,25.53,43.25,1.86,6.38,False,False,False,False,False,0,Acceptable
+bda2d5ca6f7c,2416,1736,52.44,24.88,9.09,0.84,5.22,True,False,True,False,True,3,Needs Review
+bde27560a3b8,640,480,94.93,32.91,89.38,2.82,6.77,False,False,False,True,False,1,Acceptable
+be110f3aad85,640,480,110.68,27.71,95.18,2.83,6.55,False,False,False,True,False,1,Acceptable
+be640164686b,2416,1736,74.14,35.52,7.92,0.79,5.69,False,False,True,False,True,2,Needs Review
+be644233f515,2588,1958,72.81,31.77,15.77,0.89,6.5,False,False,True,False,False,1,Acceptable
+be6eaf53228f,640,480,90.38,38.43,48.08,1.99,7.16,False,False,False,False,False,0,Acceptable
+be71e340dbaa,2588,1958,51.86,23.68,13.17,0.8,6.09,True,False,True,False,False,2,Needs Review
+be99a17d1158,2416,1736,90.22,40.96,8.7,0.83,5.28,False,False,True,False,True,2,Needs Review
+becb5885318b,640,480,103.59,17.96,48.13,1.9,5.55,False,True,False,False,True,2,Needs Review
+beda8915324d,640,480,70.13,22.91,21.32,1.3,5.93,True,False,True,False,False,2,Needs Review
+bee2621d5a8e,640,480,106.19,23.2,48.44,1.93,5.94,False,False,False,False,False,0,Acceptable
+bef30368d78d,2588,1958,51.17,24.16,3.94,0.52,5.85,True,False,True,False,False,2,Needs Review
+bf0a40de1790,640,480,118.78,28.35,53.93,2.1,6.48,False,False,False,False,False,0,Acceptable
+bf441174ad79,1050,1050,68.33,37.52,47.77,1.95,5.78,True,False,False,False,True,2,Needs Review
+bf599a93ca9b,640,480,89.57,16.8,50.29,1.99,5.75,False,True,False,False,True,2,Needs Review
+bf94a80a5ce1,640,480,68.99,18.82,33.67,1.65,5.7,True,True,False,False,True,3,Needs Review
+bfd3dcc96967,640,480,81.52,34.49,153.31,3.58,6.92,False,False,False,True,False,1,Acceptable
+bfeaf538c6ca,2416,1736,67.14,31.82,9.58,0.87,5.48,True,False,True,False,True,3,Needs Review
+c03b523cfb2d,640,480,82.87,25.15,91.78,2.79,6.54,False,False,False,True,False,1,Acceptable
+c03c647fde23,2588,1958,57.9,21.85,13.39,0.81,5.92,True,True,True,False,False,3,Needs Review
+c04f7d5ac56e,2048,1536,15.99,20.27,27.73,1.46,3.78,True,True,False,False,True,3,Needs Review
+c064277b8cc6,640,480,106.11,49.06,78.1,2.47,7.32,False,False,False,True,False,1,Acceptable
+c0b5445db374,2416,1736,98.44,46.52,9.01,0.86,5.9,False,False,True,False,False,1,Acceptable
+c0cb34b0f29f,640,480,63.97,20.5,31.51,1.62,5.79,True,True,False,False,True,3,Needs Review
+c0f1ea4d0215,1050,1050,78.42,42.93,39.99,1.81,5.81,False,False,False,False,False,0,Acceptable
+c0f6ebbff5dd,640,480,92.3,26.67,72.09,2.43,6.59,False,False,False,True,False,1,Acceptable
+c0f949e900cc,640,480,108.3,20.35,53.5,2.05,6.11,False,True,False,False,False,1,Acceptable
+c11b3794d4e9,640,480,92.48,27.58,42.78,1.89,6.3,False,False,False,False,False,0,Acceptable
+c13e52ea958e,2588,1958,55.74,28.1,13.62,0.82,6.36,True,False,True,False,False,2,Needs Review
+c16e200bb026,640,480,87.32,26.73,46.33,1.91,6.38,False,False,False,False,False,0,Acceptable
+c18a0972d652,640,480,62.09,27.27,33.59,1.64,6.53,True,False,False,False,False,1,Acceptable
+c19b684d1f54,640,480,59.2,19.98,31.08,1.52,5.8,True,True,False,False,False,2,Needs Review
+c19e4d3f6e92,640,480,76.53,26.0,55.76,2.13,6.46,False,False,False,False,False,0,Acceptable
+c1a060f49e24,2416,1736,119.33,55.07,8.85,0.85,6.04,False,False,True,False,False,1,Acceptable
+c1b6188f46c9,819,614,22.07,25.01,13.18,0.97,3.76,True,False,True,False,True,3,Needs Review
+c1ddef7c2411,640,480,87.33,27.17,32.5,1.67,6.37,False,False,False,False,False,0,Acceptable
+c1df61ca9c16,819,614,41.96,44.87,46.32,1.87,3.71,True,False,False,False,True,2,Needs Review
+c1f4bc49a4c5,640,480,100.96,21.9,30.8,1.59,6.14,False,True,False,False,False,1,Acceptable
+c1f5f01d7615,2588,1958,74.43,32.63,15.36,0.88,6.6,False,False,True,False,False,1,Acceptable
+c23ba42c5251,2416,1736,74.24,34.19,8.21,0.81,5.38,False,False,True,False,True,2,Needs Review
+c275d57d4cf9,640,480,69.1,24.29,36.53,1.68,6.32,True,False,False,False,False,1,Acceptable
+c2ab32a760b6,2588,1958,44.49,18.85,12.52,0.78,5.72,True,True,True,False,True,4,Needs Review
+c2fa7e44f4bd,640,480,94.69,25.61,46.1,1.94,6.54,False,False,False,False,False,0,Acceptable
+c320df3fe094,2416,1736,89.15,40.06,7.58,0.78,5.04,False,False,True,False,True,2,Needs Review
+c3214eb3f870,2588,1958,42.63,16.48,11.95,0.76,5.17,True,True,True,False,True,4,Needs Review
+c346339ff00f,2416,1736,71.07,34.63,10.32,0.9,5.61,True,False,True,False,True,3,Needs Review
+c370a38c855e,640,480,78.86,27.21,37.59,1.77,6.41,False,False,False,False,False,0,Acceptable
+c38bfcb69bac,640,480,77.81,28.22,32.62,1.63,6.31,False,False,False,False,False,0,Acceptable
+c39399ebd841,640,480,91.48,30.93,40.53,1.77,6.51,False,False,False,False,False,0,Acceptable
+c39c40be80e9,640,480,93.17,26.59,43.08,1.82,6.39,False,False,False,False,False,0,Acceptable
+c39d7fde814c,2416,1736,87.41,40.98,7.12,0.75,5.55,False,False,True,False,True,2,Needs Review
+c3e13501e198,640,480,76.29,22.87,65.63,2.37,6.39,False,False,False,True,False,1,Acceptable
+c3e311d899ed,640,480,95.8,24.61,51.04,2.0,6.37,False,False,False,False,False,0,Acceptable
+c3fea3498883,2416,1736,77.29,35.25,7.43,0.77,5.26,False,False,True,False,True,2,Needs Review
+c423a0b222de,640,480,58.96,30.78,84.85,2.57,6.83,True,False,False,True,False,2,Needs Review
+c434df57e02b,640,480,101.47,24.51,61.82,2.16,6.27,False,False,False,False,False,0,Acceptable
+c43d6133ca37,1050,1050,81.81,43.93,40.0,1.84,5.62,False,False,False,False,True,1,Acceptable
+c475aefa6255,1050,1050,80.23,43.63,48.52,2.0,5.73,False,False,False,False,True,1,Acceptable
+c47fe8e08b85,640,480,118.23,24.4,67.39,2.27,6.23,False,False,False,True,False,1,Acceptable
+c49c47887520,640,480,112.26,22.64,55.96,2.11,6.21,False,True,False,False,False,1,Acceptable
+c4a81ee6362b,640,480,93.3,24.03,75.35,2.45,6.13,False,False,False,True,False,1,Acceptable
+c4cfcc09fdf1,640,480,73.11,25.94,38.86,1.79,6.25,False,False,False,False,False,0,Acceptable
+c537a3ca84b1,2588,1958,41.6,14.49,11.26,0.73,5.3,True,True,True,False,True,4,Needs Review
+c54f83a2d026,640,480,82.25,31.43,111.98,3.01,6.88,False,False,False,True,False,1,Acceptable
+c56dff0321fa,2588,1958,42.79,27.85,12.21,0.77,6.33,True,False,True,False,False,2,Needs Review
+c56f9d5ae96e,640,480,97.83,24.29,68.56,2.36,6.41,False,False,False,True,False,1,Acceptable
+c57e87ac7d8b,1050,1050,69.21,38.71,43.23,1.88,6.02,True,False,False,False,False,1,Acceptable
+c57f8905dc76,640,480,96.74,30.38,118.79,3.16,6.76,False,False,False,True,False,1,Acceptable
+c582e76be4a6,2416,1736,74.52,34.03,10.55,0.92,5.23,False,False,True,False,True,2,Needs Review
+c59e7e8eeeb5,2588,1958,63.81,30.05,4.4,0.55,6.48,True,False,True,False,False,2,Needs Review
+c5b9376b1031,2416,1736,52.92,28.68,11.14,0.93,5.79,True,False,True,False,True,3,Needs Review
+c5b9a7917858,640,480,89.99,25.77,84.72,2.67,6.46,False,False,False,True,False,1,Acceptable
+c5c5c97d4404,640,480,96.16,23.71,25.77,1.41,6.38,False,False,False,False,False,0,Acceptable
+c5e5fb775899,640,480,101.32,21.16,61.95,2.23,6.15,False,True,False,True,False,2,Needs Review
+c5f88666d031,640,480,78.67,28.9,50.28,2.04,6.63,False,False,False,False,False,0,Acceptable
+c5ff8e81f094,640,480,95.41,24.89,48.76,2.02,6.41,False,False,False,False,False,0,Acceptable
+c61d374afa32,640,480,77.44,31.78,38.52,1.79,6.85,False,False,False,False,False,0,Acceptable
+c623cd3dfc93,640,480,83.89,27.6,65.33,2.32,6.7,False,False,False,True,False,1,Acceptable
+c6340f6782f3,640,480,88.93,35.74,55.12,2.07,7.02,False,False,False,False,False,0,Acceptable
+c66bf1a7d923,640,480,102.86,24.74,77.53,2.49,6.42,False,False,False,True,False,1,Acceptable
+c689594e1738,640,480,82.83,16.97,44.77,1.84,5.6,False,True,False,False,True,2,Needs Review
+c69386aeafd3,640,480,90.14,26.99,39.76,1.8,6.45,False,False,False,False,False,0,Acceptable
+c697d6496c5a,2416,1736,48.62,22.41,10.09,0.89,5.06,True,True,True,False,True,4,Needs Review
+c6c76cf68bb8,2588,1958,50.75,37.93,4.29,0.55,6.74,True,False,True,False,False,2,Needs Review
+c6d804a72e73,819,614,27.79,30.55,16.65,1.1,3.85,True,False,True,False,True,3,Needs Review
+c70ef770980e,640,480,93.46,21.62,22.28,1.35,5.97,False,True,True,False,False,2,Needs Review
+c71728f9535b,640,480,107.03,24.66,58.29,2.17,6.4,False,False,False,False,False,0,Acceptable
+c723c0765065,640,480,90.25,24.6,68.79,2.41,6.31,False,False,False,True,False,1,Acceptable
+c72492c66aa4,640,480,104.24,21.69,56.73,2.09,6.14,False,True,False,False,False,1,Acceptable
+c751a13679f3,2416,1736,99.2,44.99,9.87,0.89,5.45,False,False,True,False,True,2,Needs Review
+c75940045da2,640,480,109.0,26.39,74.56,2.5,6.47,False,False,False,True,False,1,Acceptable
+c7b8aef7c746,640,480,70.44,28.16,84.32,2.63,6.56,True,False,False,True,False,2,Needs Review
+c7c003cdaaba,2416,1736,73.97,35.01,10.04,0.89,5.47,False,False,True,False,True,2,Needs Review
+c7f4b034a731,1050,1050,80.56,42.32,43.46,1.91,5.59,False,False,False,False,True,1,Acceptable
+c80eebab468d,640,480,105.53,32.46,101.39,2.93,6.85,False,False,False,True,False,1,Acceptable
+c829f6b37ac3,640,480,67.44,30.35,37.11,1.78,6.56,True,False,False,False,False,1,Acceptable
+c849b220a7b6,1050,1050,76.76,41.44,48.08,1.99,5.83,False,False,False,False,False,0,Acceptable
+c85bc4a45f7c,640,480,83.09,26.86,61.99,2.23,6.33,False,False,False,True,False,1,Acceptable
+c867b4547f66,640,480,78.67,23.32,26.34,1.45,6.2,False,False,False,False,False,0,Acceptable
+c8799272ed2f,640,480,111.7,19.49,53.94,2.1,5.52,False,True,False,False,True,2,Needs Review
+c883b941e7d7,819,614,24.59,27.92,12.76,0.95,3.8,True,False,True,False,True,3,Needs Review
+c8a498c984f3,640,480,78.13,32.15,38.0,1.81,6.74,False,False,False,False,False,0,Acceptable
+c8beb20d5a63,2416,1736,88.24,40.6,10.28,0.91,5.59,False,False,True,False,True,2,Needs Review
+c8e05928ba0f,640,480,71.14,30.33,37.04,1.75,6.45,True,False,False,False,False,1,Acceptable
+c8f81210b738,640,480,76.06,20.23,43.14,1.85,6.21,False,True,False,False,False,1,Acceptable
+c929f270bd89,1050,1050,75.66,41.01,40.57,1.84,5.74,False,False,False,False,True,1,Acceptable
+c9725a732b15,640,480,80.86,30.72,40.53,1.88,6.76,False,False,False,False,False,0,Acceptable
+c97946322879,640,480,58.14,15.19,22.06,1.33,5.6,True,True,True,False,True,4,Needs Review
+c9cac69b9ee0,640,480,57.57,22.56,36.02,1.61,6.13,True,True,False,False,False,2,Needs Review
+c9e283e1350a,640,480,89.87,34.26,50.14,2.0,7.02,False,False,False,False,False,0,Acceptable
+ca2521ce3704,2416,1736,75.07,35.45,10.76,0.92,5.66,False,False,True,False,True,2,Needs Review
+ca30526a247c,2416,1736,70.41,33.18,7.64,0.77,5.54,True,False,True,False,True,3,Needs Review
+ca38430b1d95,819,614,36.44,39.17,27.74,1.42,3.71,True,False,False,False,True,2,Needs Review
+ca948114cb53,640,480,99.38,25.74,34.62,1.72,6.49,False,False,False,False,False,0,Acceptable
+ca9d987ffde2,2416,1736,73.07,33.2,8.42,0.81,5.15,False,False,True,False,True,2,Needs Review
+cac200729b8c,640,480,106.41,22.54,128.87,3.18,6.14,False,True,False,True,False,2,Needs Review
+cad7be9b1e4a,640,480,94.02,25.02,53.04,2.11,6.43,False,False,False,False,False,0,Acceptable
+caf8c68b4b7f,640,480,117.6,27.82,62.64,2.19,6.55,False,False,False,False,False,0,Acceptable
+cb004a78aecf,640,480,70.44,19.21,27.77,1.48,5.63,True,True,False,False,True,3,Needs Review
+cb00fbc43f3a,640,480,98.26,26.21,60.4,2.26,6.4,False,False,False,True,False,1,Acceptable
+cb2319096cee,640,480,103.85,25.2,53.42,2.1,6.47,False,False,False,False,False,0,Acceptable
+cb2eaa6e87ad,1050,1050,79.72,44.24,43.04,1.89,6.04,False,False,False,False,False,0,Acceptable
+cb484b214c95,640,480,55.82,13.89,21.41,1.3,5.42,True,True,True,False,True,4,Needs Review
+cba1fb3d80e0,640,480,107.25,22.69,43.73,1.79,5.96,False,True,False,False,False,1,Acceptable
+cbdc19b70634,640,480,84.55,22.41,28.0,1.5,6.31,False,True,False,False,False,1,Acceptable
+cbde1c64f27e,2416,1736,55.09,27.72,10.61,0.91,5.69,True,False,True,False,True,3,Needs Review
+cbf8916e5abe,640,480,102.18,28.53,43.31,1.87,6.59,False,False,False,False,False,0,Acceptable
+cbfc17046ade,2588,1958,51.77,23.5,12.88,0.8,6.19,True,False,True,False,False,2,Needs Review
+cc232dbbb4d1,640,480,101.26,26.84,60.15,2.17,6.45,False,False,False,False,False,0,Acceptable
+cc95391f2576,640,480,74.63,28.07,35.67,1.69,6.62,False,False,False,False,False,0,Acceptable
+ccad8575f78c,2416,1736,93.82,42.34,8.16,0.81,5.18,False,False,True,False,True,2,Needs Review
+ccb1ebb98403,2416,1736,65.83,30.0,9.19,0.85,5.17,True,False,True,False,True,3,Needs Review
+ccb7656b082f,640,480,67.81,24.82,47.96,2.0,6.05,True,False,False,False,False,1,Acceptable
+ccba4cf55bf5,2416,1736,82.51,37.29,9.23,0.86,5.08,False,False,True,False,True,2,Needs Review
+ccc3e15fa536,2416,1736,94.38,43.35,9.43,0.87,5.55,False,False,True,False,True,2,Needs Review
+cccaeed0bc15,640,480,66.13,17.68,30.73,1.49,5.72,True,True,False,False,True,3,Needs Review
+cd41966d03ef,1050,1050,78.86,42.23,43.12,1.89,5.78,False,False,False,False,True,1,Acceptable
+cd45c48db97d,640,480,80.6,22.58,48.0,2.05,5.83,False,True,False,False,False,1,Acceptable
+cd6cb8eca034,640,480,109.94,26.29,123.05,3.12,6.39,False,False,False,True,False,1,Acceptable
+cdf3f1c8ec1d,1050,1050,78.51,41.56,52.0,2.03,5.47,False,False,False,False,True,1,Acceptable
+cdfa6bafa14b,640,480,88.98,27.79,91.49,2.78,6.59,False,False,False,True,False,1,Acceptable
+ce08ebfff762,2588,1958,45.86,20.64,12.16,0.76,6.06,True,True,True,False,False,3,Needs Review
+ce3ac82b2824,640,480,107.66,37.48,103.3,2.97,7.14,False,False,False,True,False,1,Acceptable
+ce588daddf8d,2588,1958,45.77,15.21,11.75,0.75,5.5,True,True,True,False,True,4,Needs Review
+ce6af5e7dd4b,640,480,71.35,18.1,30.92,1.6,5.98,True,True,False,False,False,2,Needs Review
+ce78805858b3,640,480,99.31,22.38,36.11,1.69,6.32,False,True,False,False,False,1,Acceptable
+ce79b62b49f7,2416,1736,67.19,32.48,10.11,0.89,5.69,True,False,True,False,True,3,Needs Review
+cee9079c5c8c,640,480,110.54,23.4,57.71,2.14,6.33,False,False,False,False,False,0,Acceptable
+cefdb6b7fda2,2416,1736,86.33,39.17,7.32,0.76,5.23,False,False,True,False,True,2,Needs Review
+cf00f7ff4409,1050,1050,80.3,44.26,32.23,1.64,5.88,False,False,False,False,False,0,Acceptable
+cf62a20429e5,640,480,72.57,28.18,49.46,2.07,6.41,False,False,False,False,False,0,Acceptable
+cf94420fc02c,640,480,69.35,30.6,33.25,1.64,6.71,True,False,False,False,False,1,Acceptable
+cf95d13f210a,2048,1536,37.97,41.33,21.19,1.29,3.8,True,False,True,False,True,3,Needs Review
+cf98137e0faa,640,480,104.29,24.85,84.73,2.56,6.36,False,False,False,True,False,1,Acceptable
+cf99da5598c2,640,480,70.31,22.05,36.5,1.68,5.84,True,True,False,False,False,2,Needs Review
+cfe6c3a302c4,640,480,126.77,21.54,80.5,2.55,5.99,False,True,False,True,False,2,Needs Review
+d00312c50737,640,480,64.72,23.22,24.85,1.4,5.96,True,False,False,False,False,1,Acceptable
+d02fd631b440,1050,1050,79.81,44.13,40.07,1.8,5.99,False,False,False,False,False,0,Acceptable
+d04d1e8302c1,640,480,95.93,32.73,55.18,2.16,6.74,False,False,False,False,False,0,Acceptable
+d055c5298145,640,480,121.34,25.61,62.58,2.27,6.31,False,False,False,True,False,1,Acceptable
+d073f7f99d46,2588,1958,58.39,32.33,3.76,0.5,6.47,True,False,True,False,False,2,Needs Review
+d07a177c50a2,2416,1736,59.62,29.16,10.72,0.92,5.5,True,False,True,False,True,3,Needs Review
+d07f7b3453ac,640,480,85.84,22.53,38.85,1.82,6.07,False,True,False,False,False,1,Acceptable
+d087cc94e803,1050,1050,76.64,41.28,50.22,2.02,5.62,False,False,False,False,True,1,Acceptable
+d099f9ee17f2,640,480,133.85,24.91,56.88,2.19,6.26,False,False,False,False,False,0,Acceptable
+d0c9ada304c5,640,480,98.56,19.52,41.84,1.82,5.66,False,True,False,False,True,2,Needs Review
+d0d9240fb267,640,480,106.3,35.07,71.79,2.41,6.98,False,False,False,True,False,1,Acceptable
+d0defe792d44,640,480,75.86,30.62,47.2,1.99,6.75,False,False,False,False,False,0,Acceptable
+d0ee299b99ca,640,480,89.06,25.41,55.4,2.13,6.35,False,False,False,False,False,0,Acceptable
+d13d82ddc158,2416,1736,73.44,33.32,7.83,0.79,5.14,False,False,True,False,True,2,Needs Review
+d166f5253f48,1050,1050,88.02,44.72,49.88,2.08,5.2,False,False,False,False,True,1,Acceptable
+d1873f49e545,2416,1736,84.82,39.46,8.57,0.83,5.56,False,False,True,False,True,2,Needs Review
+d18c404c056f,640,480,92.09,32.83,111.21,3.06,6.91,False,False,False,True,False,1,Acceptable
+d1a276276890,640,480,79.07,25.45,51.01,2.08,6.31,False,False,False,False,False,0,Acceptable
+d1d1999d1d64,640,480,105.86,27.83,58.53,2.16,6.65,False,False,False,False,False,0,Acceptable
+d1e17c1f626f,640,480,72.18,17.68,27.22,1.45,5.67,False,True,False,False,True,2,Needs Review
+d1edebb87566,640,480,68.01,36.48,101.41,3.11,6.87,True,False,False,True,False,2,Needs Review
+d1fbba2bd872,640,480,80.67,22.54,53.54,2.07,6.13,False,True,False,False,False,1,Acceptable
+d2379ffcd65e,640,480,97.05,26.5,82.66,2.63,6.39,False,False,False,True,False,1,Acceptable
+d23aa310a873,640,480,90.25,20.59,57.99,2.04,6.09,False,True,False,False,False,1,Acceptable
+d25c41b91aa6,640,480,87.01,35.54,37.81,1.75,6.95,False,False,False,False,False,0,Acceptable
+d26370778377,640,480,96.42,24.5,43.36,1.91,6.41,False,False,False,False,False,0,Acceptable
+d28249710414,640,480,80.03,27.21,70.83,2.51,6.33,False,False,False,True,False,1,Acceptable
+d29354018b36,640,480,80.23,32.16,79.82,2.64,6.62,False,False,False,True,False,1,Acceptable
+d29d5d08e8af,2588,1958,50.7,19.26,11.66,0.75,6.0,True,True,True,False,False,3,Needs Review
+d2d6fcb41a71,640,480,71.68,33.83,60.37,2.11,6.94,False,False,False,False,False,0,Acceptable
+d31da0ad1639,640,480,90.15,18.32,43.4,1.85,5.89,False,True,False,False,False,1,Acceptable
+d395e0984942,640,480,97.62,20.64,45.75,1.95,6.05,False,True,False,False,False,1,Acceptable
+d39d66f038ff,640,480,99.2,29.79,114.8,3.08,6.53,False,False,False,True,False,1,Acceptable
+d3e10a38cefb,640,480,83.76,24.58,34.42,1.68,6.31,False,False,False,False,False,0,Acceptable
+d4266ee268a8,640,480,117.1,22.65,62.04,2.25,6.13,False,True,False,True,False,2,Needs Review
+d463abce569a,2588,1958,39.88,16.14,11.65,0.75,5.62,True,True,True,False,True,4,Needs Review
+d465bf00f65f,2416,1736,72.19,33.64,8.07,0.8,5.38,False,False,True,False,True,2,Needs Review
+d481ddad16f2,640,480,57.96,18.63,19.7,1.22,5.74,True,True,True,False,True,4,Needs Review
+d490d6bf7a9c,2416,1736,88.2,40.38,9.64,0.87,5.53,False,False,True,False,True,2,Needs Review
+d4fe9da627c7,640,480,115.14,27.93,66.22,2.43,6.64,False,False,False,True,False,1,Acceptable
+d50c55a3c762,2416,1736,68.49,32.28,12.31,0.99,5.53,True,False,True,False,True,3,Needs Review
+d557cff45218,640,480,109.82,24.24,96.33,2.82,6.31,False,False,False,True,False,1,Acceptable
+d5641bbb70f4,640,480,85.08,25.99,30.35,1.58,5.98,False,False,False,False,False,0,Acceptable
+d57bdb46e998,640,480,71.6,27.64,47.0,2.01,6.15,False,False,False,False,False,0,Acceptable
+d5d1482f6b6b,640,480,86.14,23.63,29.89,1.57,5.92,False,False,False,False,False,0,Acceptable
+d5e760a949b9,640,480,78.34,21.24,40.91,1.8,5.99,False,True,False,False,False,1,Acceptable
+d5f7be34df0d,640,480,79.21,22.29,43.32,1.85,6.17,False,True,False,False,False,1,Acceptable
+d607960647ac,640,480,69.16,21.98,59.05,2.22,5.98,True,True,False,False,False,2,Needs Review
+d60e1e5c5c0f,640,480,108.42,23.88,67.13,2.27,6.0,False,False,False,True,False,1,Acceptable
+d6301df5abf1,1050,1050,77.24,40.98,36.8,1.77,5.6,False,False,False,False,True,1,Acceptable
+d6320a089dcf,640,480,91.55,30.05,62.31,2.24,6.72,False,False,False,True,False,1,Acceptable
+d64a07eb634d,2416,1736,73.49,35.51,11.21,0.94,5.79,False,False,True,False,True,2,Needs Review
+d655d099f8d6,640,480,83.98,24.34,30.04,1.57,6.13,False,False,False,False,False,0,Acceptable
+d65a606a9289,2048,1536,40.2,44.59,20.31,1.26,3.84,True,False,True,False,True,3,Needs Review
+d667f316aa03,640,480,66.81,16.36,42.68,1.8,5.45,True,True,False,False,True,3,Needs Review
+d66b9c127924,640,480,100.35,30.92,37.09,1.72,6.73,False,False,False,False,False,0,Acceptable
+d6bef5e72002,2588,1958,87.24,31.46,15.29,0.88,6.16,False,False,True,False,False,1,Acceptable
+d6bf0d147a9d,640,480,88.2,27.48,65.61,2.31,6.56,False,False,False,True,False,1,Acceptable
+d7251d24ad17,640,480,74.43,22.68,31.94,1.58,5.99,False,True,False,False,False,1,Acceptable
+d7532b579b2b,2416,1736,45.32,24.03,8.49,0.81,5.77,True,False,True,False,True,3,Needs Review
+d7a16a05f86e,640,480,121.83,23.31,84.06,2.53,6.26,False,False,False,True,False,1,Acceptable
+d7e123072fde,2416,1736,64.08,31.61,10.45,0.91,5.68,True,False,True,False,True,3,Needs Review
+d7fc386c546f,640,480,112.29,31.29,72.23,2.41,6.63,False,False,False,True,False,1,Acceptable
+d81987552a7d,2416,1736,80.1,36.88,10.71,0.93,5.4,False,False,True,False,True,2,Needs Review
+d81c3856082a,2416,1736,82.32,37.66,7.91,0.79,5.15,False,False,True,False,True,2,Needs Review
+d8312c5b5217,2416,1736,84.52,39.76,9.61,0.87,5.62,False,False,True,False,True,2,Needs Review
+d8468d108c02,768,576,38.23,42.52,52.6,2.08,4.44,True,False,False,False,True,2,Needs Review
+d87e5a77a830,640,480,110.62,18.5,54.65,2.04,5.78,False,True,False,False,True,2,Needs Review
+d8ebfa3568ac,2896,1944,35.02,32.42,6.59,0.71,4.78,True,False,True,False,True,3,Needs Review
+d8f6c660bf2d,640,480,74.06,19.07,42.42,1.87,5.54,False,True,False,False,True,2,Needs Review
+d91d32018e74,640,480,74.83,24.23,41.66,1.86,6.17,False,False,False,False,False,0,Acceptable
+d995728f0e26,640,480,89.96,30.32,72.44,2.54,6.77,False,False,False,True,False,1,Acceptable
+d99a7151297d,2416,1736,85.9,39.36,8.06,0.8,5.41,False,False,True,False,True,2,Needs Review
+d9b846ab7972,640,480,71.52,33.66,38.0,1.83,6.55,False,False,False,False,False,0,Acceptable
+d9c9e94df371,640,480,94.5,26.37,59.75,2.19,6.61,False,False,False,False,False,0,Acceptable
+da4e9278ccfe,640,480,101.1,20.24,88.77,2.56,5.83,False,True,False,True,False,2,Needs Review
+da58ea1e0407,640,480,74.6,20.37,22.14,1.32,5.59,False,True,True,False,True,3,Needs Review
+da68a7779f0d,2416,1736,84.32,39.21,8.37,0.81,5.43,False,False,True,False,True,2,Needs Review
+da763f0c1a0f,640,480,74.84,24.69,56.76,2.14,6.41,False,False,False,False,False,0,Acceptable
+da807f93050c,640,480,83.58,24.73,104.04,2.68,6.35,False,False,False,True,False,1,Acceptable
+da91be7eeb4f,640,480,94.82,25.52,36.79,1.76,6.25,False,False,False,False,False,0,Acceptable
+daa2d1d05f49,2416,1736,61.67,27.87,13.12,1.02,5.02,True,False,True,False,True,3,Needs Review
+dabe64a3b18b,640,480,116.78,30.52,59.82,2.19,6.59,False,False,False,False,False,0,Acceptable
+dadc953e79e2,819,614,44.06,47.24,34.02,1.59,3.75,True,False,False,False,True,2,Needs Review
+daeec7b8e982,640,480,71.51,22.9,45.65,1.99,6.0,False,False,False,False,False,0,Acceptable
+dafade8b6561,640,480,118.49,24.01,75.71,2.51,6.27,False,False,False,True,False,1,Acceptable
+db169abd047e,2588,1958,61.34,31.43,14.32,0.84,6.69,True,False,True,False,False,2,Needs Review
+db5d26026ed9,640,480,76.15,23.02,56.83,2.09,6.27,False,False,False,False,False,0,Acceptable
+db682fa7f5b6,640,480,92.54,32.91,53.1,2.11,6.9,False,False,False,False,False,0,Acceptable
+db6d64fc74e9,640,480,106.26,20.77,74.06,2.43,5.84,False,True,False,True,False,2,Needs Review
+db91aeb2193e,640,480,92.84,19.37,73.6,2.47,6.04,False,True,False,True,False,2,Needs Review
+dbcbc3467e56,640,480,74.78,27.6,62.92,2.23,6.27,False,False,False,True,False,1,Acceptable
+dbd772828089,640,480,77.79,28.65,26.7,1.45,6.57,False,False,False,False,False,0,Acceptable
+dbf67b9638cd,640,480,88.49,27.1,81.51,2.49,6.63,False,False,False,True,False,1,Acceptable
+dc425ae63cf4,640,480,97.29,27.57,68.89,2.42,6.45,False,False,False,True,False,1,Acceptable
+dc6649bd0e07,640,480,81.81,16.75,23.95,1.38,5.82,False,True,False,False,False,1,Acceptable
+dc7b66c705d7,640,480,108.61,18.43,54.73,2.1,5.9,False,True,False,False,False,1,Acceptable
+dcc69ebb6b75,640,480,111.3,24.63,63.81,2.25,6.37,False,False,False,True,False,1,Acceptable
+dcee11470733,640,480,74.88,23.3,41.15,1.86,6.21,False,False,False,False,False,0,Acceptable
+dd525bbb2ca3,2592,1944,50.68,38.85,16.16,1.14,5.02,True,False,True,False,True,3,Needs Review
+dd583f42cbd0,640,480,64.52,19.98,41.08,1.8,5.9,True,True,False,False,False,2,Needs Review
+dd7c7113b438,640,480,108.8,28.49,71.39,2.42,6.74,False,False,False,True,False,1,Acceptable
+dd8aa5d8cc3e,640,480,95.16,22.65,83.48,2.63,6.33,False,True,False,True,False,2,Needs Review
+dd9c3583fd50,640,480,87.62,30.95,79.94,2.49,6.74,False,False,False,True,False,1,Acceptable
+ddc65711db04,640,480,104.13,27.47,50.59,1.98,6.54,False,False,False,False,False,0,Acceptable
+dde91361002c,640,480,109.05,21.72,36.22,1.68,6.22,False,True,False,False,False,1,Acceptable
+de202d6ca406,640,480,99.81,27.76,70.57,2.45,6.52,False,False,False,True,False,1,Acceptable
+de2bfc6ae8dc,640,480,116.1,25.87,62.32,2.26,6.31,False,False,False,True,False,1,Acceptable
+de3afa3ddd6e,640,480,38.73,32.43,31.12,1.63,6.18,True,False,False,False,False,1,Acceptable
+de491c9a3896,2416,1736,71.86,33.31,8.66,0.83,5.4,False,False,True,False,True,2,Needs Review
+de8ce19274f7,640,480,82.34,29.97,75.42,2.67,6.47,False,False,False,True,False,1,Acceptable
+deb6f3d6f1c6,2416,1736,85.4,38.76,7.81,0.79,5.27,False,False,True,False,True,2,Needs Review
+df16c3ac7046,640,480,96.5,20.11,58.76,2.13,6.05,False,True,False,False,False,1,Acceptable
+df1aa0e4fdc0,640,480,81.91,26.19,69.11,2.42,6.51,False,False,False,True,False,1,Acceptable
+df9fb7e570cd,640,480,87.11,22.59,93.16,2.73,6.29,False,True,False,True,False,2,Needs Review
+dfcde9f583c0,640,480,98.66,25.0,51.29,2.0,6.47,False,False,False,False,False,0,Acceptable
+dff147e8c2f9,640,480,108.73,18.21,41.21,1.78,5.71,False,True,False,False,True,2,Needs Review
+dff51d618ebd,640,480,66.06,20.04,39.58,1.68,5.46,True,True,False,False,True,3,Needs Review
+dfff4dd8e2a3,640,480,83.25,25.28,70.92,2.43,6.46,False,False,False,True,False,1,Acceptable
+e002ce3cfe09,640,480,124.95,24.37,61.35,2.23,6.26,False,False,False,True,False,1,Acceptable
+e03bb55dd03c,2048,1536,37.05,41.82,21.0,1.27,4.01,True,False,True,False,True,3,Needs Review
+e04b4316c2a1,2588,1958,87.29,32.21,5.79,0.64,6.45,False,False,True,False,False,1,Acceptable
+e051148841ce,2588,1958,43.07,23.17,11.77,0.75,6.04,True,False,True,False,False,2,Needs Review
+e076c2fc95fe,640,480,96.51,23.74,63.25,2.25,6.41,False,False,False,True,False,1,Acceptable
+e0bb4081ebec,2588,1958,71.03,27.12,4.71,0.57,6.19,True,False,True,False,False,2,Needs Review
+e0ccaed5f4fc,640,480,102.4,28.19,51.68,2.02,6.4,False,False,False,False,False,0,Acceptable
+e0d46318b156,640,480,106.36,25.31,45.52,1.97,6.44,False,False,False,False,False,0,Acceptable
+e12714617669,640,480,116.27,29.91,71.92,2.39,6.67,False,False,False,True,False,1,Acceptable
+e177610cf7a1,2588,1958,59.98,27.89,14.25,0.84,6.47,True,False,True,False,False,2,Needs Review
+e1a9cafeb308,2416,1736,58.6,26.73,9.99,0.89,5.13,True,False,True,False,True,3,Needs Review
+e1abc348d5bc,640,480,84.91,27.22,35.79,1.7,6.62,False,False,False,False,False,0,Acceptable
+e229725ddccd,640,480,94.01,31.34,79.02,2.48,6.91,False,False,False,True,False,1,Acceptable
+e2300fd74ccc,640,480,106.23,19.02,47.22,1.96,5.97,False,True,False,False,False,1,Acceptable
+e23d7cd089fa,640,480,97.5,20.31,40.45,1.79,5.96,False,True,False,False,False,1,Acceptable
+e26bf4a0165f,640,480,92.09,26.64,56.98,2.14,6.6,False,False,False,False,False,0,Acceptable
+e29765ebf3bc,640,480,98.31,25.95,42.41,1.82,6.56,False,False,False,False,False,0,Acceptable
+e2ae80422b9e,2588,1958,65.78,26.24,14.08,0.83,6.35,True,False,True,False,False,2,Needs Review
+e2d902dccbac,640,480,79.36,26.43,45.77,1.97,6.16,False,False,False,False,False,0,Acceptable
+e2fdc91493f4,640,480,87.06,34.96,53.97,2.02,7.03,False,False,False,False,False,0,Acceptable
+e31794f248df,640,480,90.69,23.21,36.82,1.74,6.17,False,False,False,False,False,0,Acceptable
+e319bce1d9ad,640,480,96.92,27.05,83.87,2.71,6.63,False,False,False,True,False,1,Acceptable
+e3e124e05aef,640,480,77.94,20.32,36.45,1.75,5.91,False,True,False,False,False,1,Acceptable
+e3eaf3d12ad4,2588,1958,41.61,24.84,3.57,0.49,5.86,True,False,True,False,False,2,Needs Review
+e44c5eb9cbf3,640,480,94.54,22.05,94.89,2.75,6.18,False,True,False,True,False,2,Needs Review
+e44c7c93e116,2588,1958,47.94,21.54,12.48,0.78,5.87,True,True,True,False,False,3,Needs Review
+e46a71fcb54b,640,480,93.55,34.58,91.44,2.76,6.9,False,False,False,True,False,1,Acceptable
+e48caeb90d74,640,480,83.77,29.66,35.45,1.72,6.61,False,False,False,False,False,0,Acceptable
+e4c510a40d9c,640,480,69.13,20.17,47.19,1.92,5.52,True,True,False,False,True,3,Needs Review
+e4c643b8c321,2416,1736,73.8,36.5,10.35,0.91,5.9,False,False,True,False,False,1,Acceptable
+e4e847470e49,640,480,73.5,28.97,27.6,1.44,6.54,False,False,False,False,False,0,Acceptable
+e4ea1673d8f8,640,480,74.08,25.57,62.13,2.36,6.35,False,False,False,True,False,1,Acceptable
+e4fb9b17a8e6,2416,1736,88.96,41.29,9.04,0.85,5.6,False,False,True,False,True,2,Needs Review
+e506ac43ed7d,640,480,79.95,23.4,65.47,2.29,6.37,False,False,False,True,False,1,Acceptable
+e51a5a7cb0c4,640,480,76.09,25.64,28.63,1.47,6.52,False,False,False,False,False,0,Acceptable
+e5687116e274,640,480,64.49,21.08,43.8,1.94,5.99,True,True,False,False,False,2,Needs Review
+e57ddcade9b2,2588,1958,71.98,33.04,15.11,0.87,6.61,False,False,True,False,False,1,Acceptable
+e5987d9e2a11,640,480,77.69,24.28,25.69,1.41,5.96,False,False,False,False,False,0,Acceptable
+e59c5a52ab4c,819,614,20.7,22.94,16.41,1.09,3.67,True,False,True,False,True,3,Needs Review
+e5ace8dc0bad,640,480,81.68,16.91,65.77,2.3,5.64,False,True,False,True,True,3,Needs Review
+e5bab5038b26,640,480,59.96,32.96,18.64,1.22,6.57,True,False,True,False,False,2,Needs Review
+e62ae9cc6f9d,640,480,52.04,26.83,38.89,1.81,6.12,True,False,False,False,False,1,Acceptable
+e6419843845a,640,480,103.58,29.9,85.61,2.56,6.78,False,False,False,True,False,1,Acceptable
+e675ee5cfabe,640,480,55.13,28.71,37.09,1.75,6.6,True,False,False,False,False,1,Acceptable
+e6834d55bf6b,640,480,90.87,19.74,57.53,2.04,5.39,False,True,False,False,True,2,Needs Review
+e70756bf1618,2588,1958,70.0,23.41,14.25,0.84,5.54,True,False,True,False,True,3,Needs Review
+e7081f15bdbc,640,480,107.26,30.38,97.99,2.87,6.69,False,False,False,True,False,1,Acceptable
+e73737111c4e,640,480,69.39,23.61,31.28,1.63,6.1,True,False,False,False,False,1,Acceptable
+e74f1fdebdd6,819,614,35.81,38.89,31.13,1.51,3.85,True,False,False,False,True,2,Needs Review
+e752f13c725c,640,480,71.54,30.68,36.59,1.77,6.26,False,False,False,False,False,0,Acceptable
+e754bdc1061b,640,480,84.42,26.79,37.38,1.7,6.52,False,False,False,False,False,0,Acceptable
+e7557ee92477,640,480,89.53,22.33,73.45,2.52,6.03,False,True,False,True,False,2,Needs Review
+e7655ce118ad,640,480,85.21,20.66,35.13,1.67,5.81,False,True,False,False,False,1,Acceptable
+e7a9e0ecdd65,640,480,97.05,33.51,73.88,2.4,6.72,False,False,False,True,False,1,Acceptable
+e7c6e71e699a,640,480,105.28,31.56,64.12,2.37,6.63,False,False,False,True,False,1,Acceptable
+e7f566b79edd,2416,1736,82.73,37.9,11.43,0.95,5.09,False,False,True,False,True,2,Needs Review
+e87155449e8c,640,480,76.83,25.54,41.83,1.89,6.42,False,False,False,False,False,0,Acceptable
+e87e6e5db799,640,480,77.45,24.97,34.08,1.72,6.34,False,False,False,False,False,0,Acceptable
+e8c65c471b92,819,614,26.71,28.53,15.04,1.04,3.36,True,False,True,False,True,3,Needs Review
+e8d83190b171,2416,1736,74.97,34.64,9.4,0.86,5.5,False,False,True,False,True,2,Needs Review
+e8deb6e2de83,640,480,97.43,29.65,88.38,2.65,6.56,False,False,False,True,False,1,Acceptable
+e8efde11fae0,640,480,74.15,31.79,52.18,2.01,6.75,False,False,False,False,False,0,Acceptable
+e8fd593892f7,640,480,110.94,28.63,63.68,2.26,6.72,False,False,False,True,False,1,Acceptable
+e9602a2d3044,640,480,114.98,24.92,124.39,2.98,6.11,False,False,False,True,False,1,Acceptable
+e97517f83449,640,480,66.41,29.27,30.64,1.6,6.17,True,False,False,False,False,1,Acceptable
+e976cf76fe42,640,480,67.3,25.96,70.81,2.4,6.39,True,False,False,True,False,2,Needs Review
+e982c6b5b726,640,480,89.71,21.39,39.82,1.81,6.14,False,True,False,False,False,1,Acceptable
+e999c64033df,640,480,99.35,20.97,48.6,1.95,6.19,False,True,False,False,False,1,Acceptable
+e99e5a0b8755,640,480,79.78,16.55,58.62,2.14,5.85,False,True,False,False,False,1,Acceptable
+ea35436c0b08,640,480,120.48,24.57,40.93,1.8,6.11,False,False,False,False,False,0,Acceptable
+ea4a8d1b2358,640,480,102.1,18.92,64.66,2.34,5.86,False,True,False,True,False,2,Needs Review
+ea58b230f540,640,480,73.25,24.2,70.32,2.44,6.28,False,False,False,True,False,1,Acceptable
+ea6742795adc,640,480,64.98,18.72,17.27,1.13,6.04,True,True,True,False,False,3,Needs Review
+ea746a0d54ac,2416,1736,60.16,29.33,10.17,0.89,5.37,True,False,True,False,True,3,Needs Review
+ea8e9a3144e0,2416,1736,54.86,26.8,12.15,0.98,5.38,True,False,True,False,True,3,Needs Review
+eaa11b9fd165,640,480,102.98,26.23,55.67,2.14,6.46,False,False,False,False,False,0,Acceptable
+eab2934c55e1,2588,1958,70.93,28.53,13.85,0.83,6.29,True,False,True,False,False,2,Needs Review
+ead743033ad9,640,480,101.33,17.78,42.07,1.79,5.55,False,True,False,False,True,2,Needs Review
+eb2ca71ecf29,640,480,93.95,24.23,69.08,2.35,6.14,False,False,False,True,False,1,Acceptable
+eb470f336ee2,2416,1736,93.42,47.67,7.95,0.79,6.35,False,False,True,False,False,1,Acceptable
+eb56559c9a8c,640,480,89.28,20.99,53.89,2.02,5.95,False,True,False,False,False,1,Acceptable
+eba177d4e30e,640,480,79.41,22.81,44.4,1.94,6.26,False,False,False,False,False,0,Acceptable
+ebb40c984d56,2588,1958,53.26,21.97,12.65,0.78,5.92,True,True,True,False,False,3,Needs Review
+ebb70180b81a,640,480,78.91,21.71,61.85,2.32,6.01,False,True,False,True,False,2,Needs Review
+ec1ec61a3354,2048,1536,34.36,39.14,21.66,1.3,3.91,True,False,True,False,True,3,Needs Review
+ec248c3ecd10,640,480,105.66,25.28,48.61,1.98,6.16,False,False,False,False,False,0,Acceptable
+ec353d42359d,2588,1958,44.76,27.64,3.67,0.5,6.05,True,False,True,False,False,2,Needs Review
+ec4309136788,640,480,78.68,22.79,31.69,1.65,6.29,False,True,False,False,False,1,Acceptable
+ec5b8792b1a2,2416,1736,92.15,41.98,8.38,0.82,5.36,False,False,True,False,True,2,Needs Review
+ec71f67e2cd1,2416,1736,74.15,35.42,9.57,0.87,5.67,False,False,True,False,True,2,Needs Review
+ec727873cdb7,1467,1110,73.92,37.37,77.89,1.92,6.77,False,False,False,False,False,0,Acceptable
+ec8f3ec97245,640,480,66.89,21.67,46.01,1.91,5.86,True,True,False,False,False,2,Needs Review
+ed0ccec62a3a,640,480,80.38,29.87,27.16,1.44,6.63,False,False,False,False,False,0,Acceptable
+ed59b7d44223,640,480,84.37,19.9,42.11,1.87,5.68,False,True,False,False,True,2,Needs Review
+edae318f4942,640,480,110.29,20.99,62.78,2.29,6.17,False,True,False,True,False,2,Needs Review
+edca22bdbeeb,640,480,97.69,25.03,50.38,2.04,6.36,False,False,False,False,False,0,Acceptable
+edd6984490a2,819,614,21.75,26.36,14.27,1.0,3.95,True,False,True,False,True,3,Needs Review
+edd7e3e814e8,640,480,75.91,19.94,64.88,2.33,6.16,False,True,False,True,False,2,Needs Review
+ede39fdf8477,640,480,79.56,33.67,102.44,2.97,6.83,False,False,False,True,False,1,Acceptable
+edeccdfdfdf9,640,480,69.16,29.83,49.7,2.06,6.72,True,False,False,False,False,1,Acceptable
+ee506d853270,640,480,116.83,25.08,92.49,2.71,6.21,False,False,False,True,False,1,Acceptable
+ee544d980b5e,640,480,75.79,27.28,25.49,1.39,6.55,False,False,False,False,False,0,Acceptable
+ee6e56f02740,640,480,55.81,26.45,40.94,1.81,6.46,True,False,False,False,False,1,Acceptable
+ee76112096cf,640,480,99.33,30.66,129.73,3.19,6.83,False,False,False,True,False,1,Acceptable
+ee969c006782,640,480,97.02,27.92,88.38,2.8,6.33,False,False,False,True,False,1,Acceptable
+ee98121d0c5a,2588,1958,80.09,28.71,14.68,0.86,6.25,False,False,True,False,False,1,Acceptable
+ee9d64c9be0a,2048,1536,38.49,43.49,19.58,1.24,4.03,True,False,True,False,True,3,Needs Review
+eea7f3cdc9dd,640,480,95.76,30.63,45.26,1.96,6.83,False,False,False,False,False,0,Acceptable
+eee06cf50cff,640,480,98.24,32.58,73.37,2.42,6.91,False,False,False,True,False,1,Acceptable
+ef10428bec8e,640,480,113.95,23.21,59.37,2.22,6.04,False,False,False,False,False,0,Acceptable
+ef1548136b3f,640,480,88.41,32.17,47.87,2.01,6.52,False,False,False,False,False,0,Acceptable
+ef36cbd84301,640,480,79.45,26.88,55.17,2.04,6.6,False,False,False,False,False,0,Acceptable
+ef39106db910,640,480,97.63,22.32,61.95,2.28,6.07,False,True,False,True,False,2,Needs Review
+ef44b0f4d553,2416,1736,82.01,38.83,12.08,0.98,5.65,False,False,True,False,True,2,Needs Review
+ef49726b8df9,640,480,93.98,19.78,57.4,2.14,6.06,False,True,False,False,False,1,Acceptable
+ef4c7035ce6e,640,480,121.47,24.31,48.6,1.94,6.31,False,False,False,False,False,0,Acceptable
+ef514c87f4ec,640,480,109.48,30.26,88.82,2.74,6.76,False,False,False,True,False,1,Acceptable
+ef5f4ffdd75c,2416,1736,84.35,39.5,9.88,0.89,5.6,False,False,True,False,True,2,Needs Review
+ef8c405f0c7b,640,480,105.63,25.01,95.55,2.89,6.4,False,False,False,True,False,1,Acceptable
+f04b0e450206,640,480,116.02,36.3,103.66,2.96,7.08,False,False,False,True,False,1,Acceptable
+f059ab26d40a,640,480,60.88,23.94,23.91,1.42,5.94,True,False,False,False,False,1,Acceptable
+f07ca35b523b,640,480,96.84,28.67,62.21,2.23,6.69,False,False,False,True,False,1,Acceptable
+f0848f9ccf92,640,480,110.57,22.99,34.4,1.64,6.13,False,False,False,False,False,0,Acceptable
+f08c01a8a480,2588,1958,65.42,30.68,13.83,0.83,6.58,True,False,True,False,False,2,Needs Review
+f092448b6617,2588,1958,40.38,19.22,11.73,0.75,5.81,True,True,True,False,False,3,Needs Review
+f0a4b6713914,640,480,112.76,23.78,53.09,2.08,6.33,False,False,False,False,False,0,Acceptable
+f0d3048b5a3f,2416,1736,79.68,37.01,8.88,0.84,5.49,False,False,True,False,True,2,Needs Review
+f0e6fd9a71d8,640,480,103.22,38.28,87.18,2.7,7.14,False,False,False,True,False,1,Acceptable
+f0fe049d478b,2588,1958,67.81,24.64,14.38,0.85,5.98,True,False,True,False,False,2,Needs Review
+f10e7a05264b,2896,1944,55.97,51.41,6.83,0.74,5.02,True,False,True,False,True,3,Needs Review
+f1178112a435,640,480,85.37,28.85,62.7,2.24,6.76,False,False,False,True,False,1,Acceptable
+f1416b6ac0f0,2416,1736,93.03,43.51,7.74,0.79,5.82,False,False,True,False,False,1,Acceptable
+f1541578ba01,2048,1536,38.73,41.44,20.02,1.24,3.61,True,False,True,False,True,3,Needs Review
+f15d74f144a9,640,480,91.02,28.23,46.24,1.86,6.71,False,False,False,False,False,0,Acceptable
+f167245c0bdf,640,480,82.11,27.42,49.15,1.97,6.49,False,False,False,False,False,0,Acceptable
+f1fe9471fc83,2416,1736,80.92,36.78,10.13,0.9,5.09,False,False,True,False,True,2,Needs Review
+f218a44247b1,640,480,77.44,17.7,50.39,1.96,5.93,False,True,False,False,False,1,Acceptable
+f2320b9e1197,640,480,82.3,37.16,98.2,2.87,6.55,False,False,False,True,False,1,Acceptable
+f237bd2d4189,2588,1958,75.84,35.86,4.71,0.57,6.86,False,False,True,False,False,1,Acceptable
+f3135d8ed877,640,480,117.99,29.07,86.44,2.68,6.64,False,False,False,True,False,1,Acceptable
+f320b5f7f5b5,640,480,105.25,23.28,56.14,2.1,6.3,False,False,False,False,False,0,Acceptable
+f32613d8dd7f,640,480,97.56,27.6,77.44,2.5,6.68,False,False,False,True,False,1,Acceptable
+f32bdf2a84ec,640,480,70.41,26.6,25.03,1.46,6.29,True,False,False,False,False,1,Acceptable
+f32e563daf7b,640,480,98.44,26.49,44.14,1.86,6.53,False,False,False,False,False,0,Acceptable
+f360627bb76b,640,480,69.05,20.08,36.27,1.67,5.68,True,True,False,False,True,3,Needs Review
+f36969f69b4f,2416,1736,64.97,30.75,10.44,0.91,5.34,True,False,True,False,True,3,Needs Review
+f39ce81e62e4,640,480,88.27,26.11,34.81,1.7,6.27,False,False,False,False,False,0,Acceptable
+f3a6c7df5fdc,640,480,85.05,22.03,33.31,1.61,6.02,False,True,False,False,False,1,Acceptable
+f3bebccd8f01,2416,1736,71.77,34.11,8.47,0.82,5.51,False,False,True,False,True,2,Needs Review
+f3bf83a0e378,640,480,86.88,29.4,42.28,1.86,6.69,False,False,False,False,False,0,Acceptable
+f3d95fad170c,640,480,101.88,32.34,104.3,2.96,6.89,False,False,False,True,False,1,Acceptable
+f3daf369a103,640,480,84.17,26.26,84.92,2.59,6.36,False,False,False,True,False,1,Acceptable
+f3e5159e0b2d,640,480,109.89,21.25,76.6,2.46,5.99,False,True,False,True,False,2,Needs Review
+f3f696c65bfd,640,480,96.56,23.0,64.32,2.3,6.17,False,False,False,True,False,1,Acceptable
+f41ef796cc0d,2416,1736,70.49,31.66,10.22,0.9,4.89,True,False,True,False,True,3,Needs Review
+f443c3d7ab22,2592,1944,48.36,41.93,19.61,1.28,5.3,True,False,True,False,True,3,Needs Review
+f444cd113883,640,480,85.2,38.18,63.18,2.42,6.56,False,False,False,True,False,1,Acceptable
+f44fd938c664,640,480,84.01,23.99,49.26,2.04,6.42,False,False,False,False,False,0,Acceptable
+f45ceb654c4d,2588,1958,38.23,20.79,11.66,0.75,5.93,True,True,True,False,False,3,Needs Review
+f47c5fc86387,640,480,96.64,27.17,61.05,2.25,6.64,False,False,False,True,False,1,Acceptable
+f4a37bac1050,640,480,88.95,25.04,63.23,2.18,6.42,False,False,False,False,False,0,Acceptable
+f506b2b3c950,640,480,79.31,24.56,28.99,1.55,6.19,False,False,False,False,False,0,Acceptable
+f524093e34ea,640,480,92.3,18.97,42.89,1.89,5.96,False,True,False,False,False,1,Acceptable
+f526c7a16749,640,480,83.7,35.51,47.87,1.99,6.54,False,False,False,False,False,0,Acceptable
+f535da2b9102,2416,1736,89.06,43.91,9.61,0.88,6.17,False,False,True,False,False,1,Acceptable
+f543269b7905,2416,1736,70.19,33.69,10.25,0.9,5.68,True,False,True,False,True,3,Needs Review
+f54b2ebf7f43,640,480,69.52,21.92,92.09,2.82,6.29,True,True,False,True,False,3,Needs Review
+f576e224de55,640,480,75.1,26.53,84.65,2.72,6.45,False,False,False,True,False,1,Acceptable
+f5aa838e2ffc,640,480,97.5,50.06,85.66,2.55,7.54,False,False,False,True,False,1,Acceptable
+f5b4f7bc69e7,1050,1050,78.08,44.84,54.78,2.09,6.13,False,False,False,False,False,0,Acceptable
+f5ebdedbba98,640,480,129.9,27.91,66.62,2.32,6.38,False,False,False,True,False,1,Acceptable
+f636fc9e4355,640,480,89.84,25.75,41.69,1.87,6.44,False,False,False,False,False,0,Acceptable
+f6578f3dfafe,2416,1736,89.37,41.38,9.19,0.86,5.58,False,False,True,False,True,2,Needs Review
+f68ada6a0892,640,480,80.99,23.91,60.73,2.35,5.88,False,False,False,True,False,1,Acceptable
+f6a79dbb4339,640,480,87.39,28.62,30.75,1.59,6.7,False,False,False,False,False,0,Acceptable
+f6a9c937e6d6,819,614,45.7,49.18,37.75,1.69,3.98,True,False,False,False,True,2,Needs Review
+f7113d580492,640,480,77.4,30.06,62.86,2.27,6.57,False,False,False,True,False,1,Acceptable
+f72a18c76408,640,480,63.94,25.49,51.01,2.06,6.23,True,False,False,False,False,1,Acceptable
+f73e8ec73179,640,480,61.52,21.23,27.39,1.48,6.32,True,True,False,False,False,2,Needs Review
+f756b1c4c52b,640,480,60.61,20.89,33.14,1.66,5.91,True,True,False,False,False,2,Needs Review
+f75b65c8cc4c,640,480,80.4,23.81,34.67,1.69,6.07,False,False,False,False,False,0,Acceptable
+f785337edf07,2416,1736,84.33,37.7,11.96,0.98,4.93,False,False,True,False,True,2,Needs Review
+f7b4b4cf9161,640,480,88.54,21.86,44.86,1.9,6.05,False,True,False,False,False,1,Acceptable
+f7b5f3581d20,640,480,76.0,18.73,30.84,1.58,5.84,False,True,False,False,False,1,Acceptable
+f7cb2e6212b2,640,480,89.12,27.42,41.68,1.83,6.53,False,False,False,False,False,0,Acceptable
+f7dd2700a3d5,1050,1050,73.47,40.17,42.22,1.85,5.84,False,False,False,False,False,0,Acceptable
+f7de9615aea3,640,480,109.52,18.61,45.37,1.91,5.91,False,True,False,False,False,1,Acceptable
+f7f026a5a4bb,640,480,109.72,23.68,91.46,2.68,6.32,False,False,False,True,False,1,Acceptable
+f7f8dd6cd6bd,640,480,92.38,22.96,60.26,2.21,6.27,False,False,False,False,False,0,Acceptable
+f85bf43b7e05,640,480,98.6,23.38,38.88,1.78,6.1,False,False,False,False,False,0,Acceptable
+f893813ed0d4,2588,1958,92.88,33.39,16.82,0.93,6.44,False,False,True,False,False,1,Acceptable
+f898d3e8ed90,640,480,106.68,31.71,64.12,2.22,6.65,False,False,False,False,False,0,Acceptable
+f8aa9af6ca63,1050,1050,81.46,44.16,41.61,1.87,5.96,False,False,False,False,False,0,Acceptable
+f8b184ad0701,640,480,88.07,23.4,27.67,1.51,6.07,False,False,False,False,False,0,Acceptable
+f8b9c9f5235f,2416,1736,68.48,32.4,9.12,0.85,5.44,True,False,True,False,True,3,Needs Review
+f8f530fa573e,2416,1736,84.16,39.39,9.72,0.88,5.58,False,False,True,False,True,2,Needs Review
+f9642cf6a5bb,640,480,85.17,25.86,41.33,1.81,6.56,False,False,False,False,False,0,Acceptable
+f96f06803471,640,480,76.42,31.39,67.37,2.31,6.42,False,False,False,True,False,1,Acceptable
+f96fecb16957,640,480,90.15,22.29,104.68,2.81,6.38,False,True,False,True,False,2,Needs Review
+f99a9ad63dda,2588,1958,52.21,19.44,12.8,0.79,5.92,True,True,True,False,False,3,Needs Review
+f9e7f614c91d,640,480,96.19,23.2,35.21,1.69,6.21,False,False,False,False,False,0,Acceptable
+f9f1cd9ed16c,640,480,80.43,30.36,94.19,2.88,6.84,False,False,False,True,False,1,Acceptable
+f9f3d97f3269,2416,1736,94.01,43.73,11.46,0.96,5.81,False,False,True,False,False,1,Acceptable
+fa007743976a,640,480,123.35,23.29,66.52,2.26,6.29,False,False,False,True,False,1,Acceptable
+fa09c97a2887,2416,1736,91.33,44.43,11.65,0.97,5.84,False,False,True,False,False,1,Acceptable
+fa7a97f4de76,819,614,22.62,25.83,15.91,1.07,3.73,True,False,True,False,True,3,Needs Review
+fa8b04533b99,640,480,73.23,29.32,60.24,2.17,6.4,False,False,False,False,False,0,Acceptable
+fa98490bc13c,640,480,113.61,28.11,82.38,2.54,6.58,False,False,False,True,False,1,Acceptable
+fa988ad2271e,2588,1958,36.59,19.49,3.21,0.47,6.01,True,True,True,False,False,3,Needs Review
+fab7d8e8a1fa,640,480,89.74,17.2,31.95,1.57,5.69,False,True,False,False,True,2,Needs Review
+fac5beea82bd,640,480,64.63,27.46,60.25,2.22,6.47,True,False,False,False,False,1,Acceptable
+fb2d29623cfc,640,480,108.15,28.84,53.76,2.06,6.56,False,False,False,False,False,0,Acceptable
+fb5b3c8d9cbb,640,480,74.76,25.67,56.6,2.21,6.19,False,False,False,False,False,0,Acceptable
+fb75ed010413,640,480,73.16,28.22,81.61,2.57,6.65,False,False,False,True,False,1,Acceptable
+fbb5cb3a2222,819,614,33.97,37.64,23.0,1.29,4.02,True,False,True,False,True,3,Needs Review
+fbc502a64901,2416,1736,74.76,35.45,8.55,0.82,5.63,False,False,True,False,True,2,Needs Review
+fbc8b60526f1,640,480,75.15,28.86,41.38,1.82,6.37,False,False,False,False,False,0,Acceptable
+fbcd28a51ef7,640,480,76.82,26.82,46.92,1.91,6.54,False,False,False,False,False,0,Acceptable
+fbe36fdd76be,640,480,75.19,19.4,31.85,1.52,6.03,False,True,False,False,False,1,Acceptable
+fc3935afc788,640,480,88.96,20.22,57.91,2.18,5.71,False,True,False,False,True,2,Needs Review
+fc44a4ffaa45,640,480,86.99,18.4,54.02,2.05,5.75,False,True,False,False,True,2,Needs Review
+fc5ea7f74c48,640,480,88.39,24.0,40.27,1.86,6.27,False,False,False,False,False,0,Acceptable
+fc66648f758e,640,480,109.45,24.16,51.26,2.02,6.23,False,False,False,False,False,0,Acceptable
+fc67df1e574e,819,614,24.14,26.39,14.56,1.02,3.51,True,False,True,False,True,3,Needs Review
+fc6c9d0efe53,2592,1944,50.59,43.31,17.6,1.21,5.16,True,False,True,False,True,3,Needs Review
+fc79feb5deed,640,480,98.51,22.77,63.32,2.27,6.1,False,True,False,True,False,2,Needs Review
+fcbc1f4b5342,640,480,100.56,32.9,79.28,2.52,6.93,False,False,False,True,False,1,Acceptable
+fcd166e6e4b5,1050,1050,87.66,48.21,43.53,1.91,6.18,False,False,False,False,False,0,Acceptable
+fcea00df9f33,2416,1736,73.49,33.41,10.6,0.92,5.19,False,False,True,False,True,2,Needs Review
+fd2978398705,2416,1736,73.93,33.78,8.92,0.84,5.16,False,False,True,False,True,2,Needs Review
+fd2d58c6cd45,2416,1736,80.46,36.88,8.3,0.81,5.37,False,False,True,False,True,2,Needs Review
+fd4d81b43e84,640,480,98.04,31.92,116.59,2.99,6.46,False,False,False,True,False,1,Acceptable
+fd7cc592106e,640,480,89.37,19.04,46.15,1.92,5.81,False,True,False,False,False,1,Acceptable
+fd8e6b0b2e45,640,480,85.9,30.94,32.74,1.66,6.53,False,False,False,False,False,0,Acceptable
+fda8612fcc8c,640,480,86.46,31.3,41.13,1.82,6.81,False,False,False,False,False,0,Acceptable
+fdde61dd1bde,2416,1736,76.14,37.34,11.21,0.95,5.93,False,False,True,False,False,1,Acceptable
+fde8778182af,640,480,79.97,24.73,31.04,1.55,6.56,False,False,False,False,False,0,Acceptable
+fe0a340c4477,640,480,106.85,25.91,112.29,3.02,6.5,False,False,False,True,False,1,Acceptable
+fe190d618acf,640,480,79.91,23.59,71.98,2.39,6.28,False,False,False,True,False,1,Acceptable
+fe1d2f703efc,640,480,74.91,21.67,61.57,2.3,5.8,False,True,False,True,False,2,Needs Review
+fe5618ad2460,640,480,72.45,28.06,29.63,1.56,6.09,False,False,False,False,False,0,Acceptable
+fe57ff56618e,640,480,67.08,20.91,30.45,1.57,6.11,True,True,False,False,False,2,Needs Review
+fe84ad1df04b,640,480,83.14,21.22,48.52,1.91,6.07,False,True,False,False,False,1,Acceptable
+fe920e47b72d,640,480,70.21,27.01,54.04,2.18,6.2,True,False,False,False,False,1,Acceptable
+fed9d587f158,640,480,54.77,14.21,30.15,1.57,5.44,True,True,False,False,True,3,Needs Review
+fee5bd042c3b,640,480,113.33,27.21,56.21,2.13,6.53,False,False,False,False,False,0,Acceptable
+fef8e645d030,640,480,92.64,23.35,58.3,2.23,5.89,False,False,False,True,False,1,Acceptable
+ff2fd94448de,640,480,82.69,34.56,67.06,2.41,6.9,False,False,False,True,False,1,Acceptable
+ff4c945d9b17,2588,1958,69.45,33.97,13.94,0.83,6.56,True,False,True,False,False,2,Needs Review
+ff64897ac0d8,640,480,102.86,25.57,45.05,1.87,6.38,False,False,False,False,False,0,Acceptable
+ffa73465b705,2416,1736,76.55,36.92,11.39,0.95,5.79,False,False,True,False,True,2,Needs Review
+ffdc2152d455,819,614,18.33,21.19,14.7,1.02,3.81,True,True,True,False,True,4,Needs Review
